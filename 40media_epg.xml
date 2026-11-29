@@ -39,40 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261129025850 +0000" stop="20261129031015 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">La aventura de Allan</sub-title>
-    <desc lang="es">Allan tiene la tarea de encontrar más sujetapapeles para la oficina. *Te escupe*</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fedd2b9b4959c5a79e384b55f13f8ebc?w=400" />
-  </programme>
-  <programme start="20261129031015 +0000" stop="20261129032917 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">¿El jefe encuentra el amor?</sub-title>
-    <desc lang="es">DESCARGO DE RESPONSABILIDAD: Solo un aviso - este es el episodio más aterrador de cualquier caricatura que jamás se haya creado.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6bb68c94d10bc037245b07f8259a496?w=400" />
-  </programme>
-  <programme start="20261129032917 +0000" stop="20261129040350 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Les dimos armas</sub-title>
-    <desc lang="es">Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/984abb51c65c0197569232d4c6146991?w=400" />
-  </programme>
-  <programme start="20261129040350 +0000" stop="20261129045205 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Acuerdo no violento</sub-title>
-    <desc lang="es">Tras el encuentro cercano de Jesse con la muerte, Walt acepta producir más drogas para Tuco, mientras Skyler sospecha que su hermana robó un costoso regalo para bebés.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c7c49cba6ba420861bed47f9177c5b9a?w=400" />
-  </programme>
-  <programme start="20261129045205 +0000" stop="20261129064824 +0000" channel="entchannel">
-    <title lang="es">Dos Tipos Peligrosos</title>
-    <desc lang="es">En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a2df8886c919508b00974eca32d00ea9?w=400" />
-  </programme>
   <programme start="20261129064824 +0000" stop="20261129090313 +0000" channel="entchannel">
     <title lang="es">El Mundo Según Garp</title>
     <desc lang="es">A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.</desc>
@@ -736,24 +702,6 @@
     <desc lang="es">Cuando el show de Gabbo causa que el programa de Krusty sea cancelado, Krusty rápidamente llega a la pobreza. Pero Bart y Lisa le ayudan a organizar un especial de regreso, con la presencia de Bette Midler, Elizabeth Taylor, Hugh Hefner, Johnny Carson, Luke Perry, los Red Hot...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/935fb9909edc3af5960be930b1edddee?w=400" />
-  </programme>
-  <programme start="20261129030124 +0000" stop="20261129044155 +0000" channel="entfamily">
-    <title lang="es">Viceversa</title>
-    <desc lang="es">Charlie es un niño que tiene un deseo bastante peculiar: cambiarse por su padre Marshall, un ejecutivo de una empresa de juguetes. Lo malo es que su deseo se cumple, aunque padre e hijo conservan su cuerpo original: mientras Marshall permanece adulto, pero con la mente de un n...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/17d1b0813a8a44e77b98cd1775f6c1f7?w=400" />
-  </programme>
-  <programme start="20261129044155 +0000" stop="20261129061719 +0000" channel="entfamily">
-    <title lang="es">Elementos</title>
-    <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3eff7a4106b8dcf0295d31de827d0f64?w=400" />
-  </programme>
-  <programme start="20261129061719 +0000" stop="20261129075928 +0000" channel="entfamily">
-    <title lang="es">El gran Showman</title>
-    <desc lang="es">Celebra el nacimiento del mundo del espectáculo y habla de un visionario que se levantó de la nada para crear un espectáculo que se convirtió en una sensación mundial.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d90910105eca92a47be146b83257d2d5?w=400" />
   </programme>
   <programme start="20261129075928 +0000" stop="20261129093312 +0000" channel="entfamily">
     <title lang="es">Río</title>
@@ -2684,18 +2632,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261129025953 +0000" stop="20261129052246 +0000" channel="entmovies">
-    <title lang="es">La caída del halcón negro</title>
-    <desc lang="es">En octubre de 1993, una unidad de élite del Ejército de Estados Unidos es enviada a Mogadiscio, la capital de Somalia, para realizar una misión en plena guerra civil. Sin embargo, lo que parecía ser una misión sencilla se convierte en una pesadilla.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd205835b08a8d88a231b7eed02a5556?w=400" />
-  </programme>
-  <programme start="20261129052246 +0000" stop="20261129072125 +0000" channel="entmovies">
-    <title lang="es">Amigos Intocables</title>
-    <desc lang="es">Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6f4c037a55599df5a791661d097e21f5?w=400" />
-  </programme>
   <programme start="20261129072125 +0000" stop="20261129085940 +0000" channel="entmovies">
     <title lang="es">El Juez</title>
     <desc lang="es">Hank Palmer, un importante abogado, regresa a su hogar tras la muerte de su madre. Se entera entonces de que su padre, un juez alcohólico con quien no se trata, es sospechoso de haber cometido un crimen. Hank decide investigar el caso.</desc>
@@ -3181,41 +3117,6 @@
     <desc lang="es">El Dr. Drakken tiene un nuevo y malvado plan para dominar el planeta, pro su éxito depende de encontrar el punto débil de Kim Posible. ¿Esta debilidad, tendrá algo que ver con un chico llamado Eric? Kim está totalmente distraída con la fiesta de fin de curso, mientras Ron está...</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a74f9a5b9d740801400a21a5f6a79df?w=400" />
-  </programme>
-  <programme start="20261129030014 +0000" stop="20261129041305 +0000" channel="entdrama">
-    <title lang="es">Hermanos de Sangre</title>
-    <sub-title lang="es">Punto de quiebre</sub-title>
-    <desc lang="es">Ilustra el estrés y la fatiga producto del combate alrededor del pueblo de Foy, en Bélgica. El episodio está narrado desde la perspectiva del sargento primero Carwood Lipton. El capitán Ronald Speirs se convierte en el nuevo CO (Commanding Officer, o en español, Capitán de la...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c78338ae760be802851aaa7fc6eae348?w=400" />
-  </programme>
-  <programme start="20261129041305 +0000" stop="20261129051219 +0000" channel="entdrama">
-    <title lang="es">Hermanos de Sangre</title>
-    <sub-title lang="es">El Último Patrullaje</sub-title>
-    <desc lang="es">La Compañía Easy es enviada al pueblo de Haguenau. Este episodio está contado desde la perspectiva de David Webster, un soldado miembro desde la fundación de la compañía Easy que, por no haber estado en Bastogne, era tratado como un reemplazo, y el Tte. Jones de reemplazo inte...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92104d632a3d73a47c5ae35be12bb2ca?w=400" />
-  </programme>
-  <programme start="20261129051219 +0000" stop="20261129060121 +0000" channel="entdrama">
-    <title lang="es">Jack Ryan</title>
-    <sub-title lang="es">Druz'ya I Vrag</sub-title>
-    <desc lang="es">Jack y Mike se dirigen a un puesto avanzado misterioso y abandonado en Rusia para apoderarse del dispositivo nuclear Sokol, pero un visitante inesperado frustra sus planes. Mientras tanto, Petr busca rescatar a Alena, quien ha sido secuestrada por su propio jefe de seguridad.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5e46621fb89aa31019515a8787fa2948?w=400" />
-  </programme>
-  <programme start="20261129060121 +0000" stop="20261129065840 +0000" channel="entdrama">
-    <title lang="es">The Pacific</title>
-    <sub-title lang="es">Episodio 4</sub-title>
-    <desc lang="es">After leaving Melbourne, the weather works against the leathernecks as Leckie falls seriously ill and Sledge gets assigned to New Britain.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2fc6c288425d46904cedba46bc46db44?w=400" />
-  </programme>
-  <programme start="20261129065840 +0000" stop="20261129074610 +0000" channel="entdrama">
-    <title lang="es">El Escudo</title>
-    <sub-title lang="es">Episodio 2</sub-title>
-    <desc lang="es">Lem's loyalty to Vic is tested when he's interrogated by Lt. Kavanaugh and Aceveda about the Strike Team's corrupt past.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4966f11160d34e735ff0c1e9d015389f?w=400" />
   </programme>
   <programme start="20261129074610 +0000" stop="20261129085025 +0000" channel="entdrama">
     <title lang="es">Por mandato del cielo</title>
@@ -3855,18 +3756,6 @@
     <desc lang="es">Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark e...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/156658f682adee51f9c75887373817b9?w=400" />
-  </programme>
-  <programme start="20261129030027 +0000" stop="20261129044634 +0000" channel="entclassic">
-    <title lang="es">El Cuervo</title>
-    <desc lang="es">En Detroit, Míchigan, el músico de rock Eric Draven, es brutalmente asesinado al ser arrojado por una ventana de su departamento y su novia, Shelly Webster, que tras ser violada por varios hombres es llevada al hospital donde, unas horas después, muere también. El doble crimen...</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6e0769cf54bddbb222e89ad8388eebb9?w=400" />
-  </programme>
-  <programme start="20261129044634 +0000" stop="20261129062635 +0000" channel="entclassic">
-    <title lang="es">Juegos sexuales</title>
-    <desc lang="es">Kathryn  y su hermanastro Sebastian, todavía estudiantes de bachillerato en un elitista instituto de Nueva York, deciden hacer una maquiavélica apuesta. Se trata de que Sebastian, un consumado Don Juan, se acueste con Annette, una joven que quiere permanecer virgen hasta su ma...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c8c6761cd186ec6d8eb7acd406858cab?w=400" />
   </programme>
   <programme start="20261129062635 +0000" stop="20261129085959 +0000" channel="entclassic">
     <title lang="es">Tiempos Violentos</title>
@@ -4595,18 +4484,6 @@
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a776a419d72cb13ac7efd89e30f1e3d?w=400" />
   </programme>
-  <programme start="20261129030221 +0000" stop="20261129053908 +0000" channel="entlife">
-    <title lang="es">La noche más oscura</title>
-    <desc lang="es">Tras varios años de investigación de la CIA, que incluyó torturas a prisioneros en Afganistán, y gracias sobre todo a la perserverancia y decisión de la agente especial Maya (Jessica Chastain), por fin el presidente Obama dio el visto bueno a la operación militar que acabó con...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/619b783c460921d29010dc74f503caf1?w=400" />
-  </programme>
-  <programme start="20261129053908 +0000" stop="20261129071928 +0000" channel="entlife">
-    <title lang="es">Camino a la redención</title>
-    <desc lang="es">La vida de dos padres se cruza cuando uno de ellos se ve involucrado en un terrible atropello y se da a la fuga, dejando al hijo del otro muerto en la cuneta. Los dos hombres (Joaquin Phoenix y Mark Ruffalo) reaccionan de un modo inesperado.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7b2fea3e5baa5f8e6d9efac4c14b5692?w=400" />
-  </programme>
   <programme start="20261129071928 +0000" stop="20261129085814 +0000" channel="entlife">
     <title lang="es">¿Qué Pasó Ayer? Parte III</title>
     <desc lang="es">Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida, pues que cuando estos chicos salen a la carretera, y sobre todo cuando aparece Chow… la suerte está ec...</desc>
@@ -5203,12 +5080,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2a70dd399b74c7628e2522a5d4678252?w=400" />
   </programme>
-  <programme start="20261129035806 +0000" stop="20261129061017 +0000" channel="entextreme">
-    <title lang="es">Enemigo Público</title>
-    <desc lang="es">La vida de Robert Clayton Dean va a cambiar. Una casualidad pondrá en peligro su feliz hogar y su brillante carrera como abogado cuando hasta sus manos llega una cinta de video con las imágenes del asesinato de un miembro del Congreso de los Estados Unidos, en la que aparecen...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c2fc2842a1f2fd4ed2d209f82d0f65df?w=400" />
-  </programme>
   <programme start="20261129061017 +0000" stop="20261129085805 +0000" channel="entextreme">
     <title lang="es">El resplandor</title>
     <desc lang="es">Una familia se dirige a un hotel aislado durante el invierno donde una presencia siniestra influye en la violencia del padre, mientras que su hijo psíquico ve horribles presentimientos tanto del pasado como del futuro.</desc>
@@ -5694,24 +5565,6 @@
     <desc lang="es">Cris Johnson es un mago de Las Vegas bendecido con un don que también es una maldición: cuenta con la sobrenatural capacidad de saber qué va a ocurrir a continuación. Johnson puede ver el futuro unos cuantos minutos más allá del momento presente, un talento extrasensorial que,...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/974d8c01a4374e0bf0a19f05d47880b8?w=400" />
-  </programme>
-  <programme start="20261129025954 +0000" stop="20261129043037 +0000" channel="entcomedy">
-    <title lang="es">Analízate</title>
-    <desc lang="es">El mafioso Paul Vitti está de nuevo en la cárcel y va a necesitar asesoramiento serio cuando salga. Naturalmente, vuelve a su analista, el Dr. Ben Sobel en busca de ayuda y encuentra que es el propio Sobel quien necesita ayuda seria, puesto que ha heredado la práctica familiar...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f461430698356e0e36358021eef197a4?w=400" />
-  </programme>
-  <programme start="20261129043037 +0000" stop="20261129060740 +0000" channel="entcomedy">
-    <title lang="es">Sunshine Cleaning</title>
-    <desc lang="es">Rose y Norah Lorkowski son dos hermanas en paro que encuentran una particular forma de ganarse la vida: limpiar las escenas de crimen después de que la policía haya hecho su trabajo. Durante años, Rose (Amy Adams) fue líder de las animadoras y parecía tener un futuro prometedo...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9d483664b06d524e65989da5199a0273?w=400" />
-  </programme>
-  <programme start="20261129060740 +0000" stop="20261129073639 +0000" channel="entcomedy">
-    <title lang="es">Don Jon</title>
-    <desc lang="es">Jon Martello tiene un objetivo para todo en su vida: su apartamento, su automóvil, su familia, su iglesia y, por supuesto, las mujeres. Sus amigos incluso lo llaman Don Jon debido a su capacidad para sacar "10s" todos los fines de semana sin fallar. Sin embargo, incluso las me...</desc>
-    <category lang="es">Romance</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/50b59ed5f36c29205ca6f00ebe51d0e3?w=400" />
   </programme>
   <programme start="20261129073639 +0000" stop="20261129085952 +0000" channel="entcomedy">
     <title lang="es">A prueba de balas</title>
@@ -6584,61 +6437,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9556b7bf33cd17e3036496e6c12beebd?w=400" />
   </programme>
-  <programme start="20261129043828 +0000" stop="20261129054315 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Atletico Tucuman vs. Platense 2026 Copa Argentina</title>
-    <desc lang="es">Platense se levantó, llevó el encuentro a los penales y clasificó a las final de la Copa Argentina</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129054315 +0000" stop="20261129064955 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Argentinos Juniors vs. Independiente Rivadavia 2026 Liga Profesional 2</title>
-    <desc lang="es">El Bicho ganó en La Paternal 1-0 frente a Independiente Rivadavia con gol de Prieto.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129064955 +0000" stop="20261129075429 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Argentinos Juniors vs. Independiente Rivadavia 2026 Liga Profesional 2</title>
-    <desc lang="es">El Bicho ganó en La Paternal 1-0 frente a Independiente Rivadavia con gol de Prieto.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129075429 +0000" stop="20261129090635 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 River Plate vs. Racing 2026 Liga Profesional 2</title>
-    <desc lang="es">River fue más certero en el Monumental y venció 1-0 a Racing en un cruce determinante de la fecha.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129090635 +0000" stop="20261129100903 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 River Plate vs. Racing 2026 Liga Profesional 2</title>
-    <desc lang="es">River fue más certero en el Monumental y venció 1-0 a Racing en un cruce determinante de la fecha.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129100903 +0000" stop="20261129111549 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Independiente vs. Boca Juniors 2026 Liga Profesional 2</title>
-    <desc lang="es">En un clásico caliente en Avellaneda, Boca festejó por la mínima y superó 1-0 a Independiente.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129111549 +0000" stop="20261129122158 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Independiente vs. Boca Juniors 2026 Liga Profesional 2</title>
-    <desc lang="es">En un clásico caliente en Avellaneda, Boca festejó por la mínima y superó 1-0 a Independiente.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129122158 +0000" stop="20261129132402 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">Hay Equipo vs. Olga 1</title>
-    <desc lang="es">El famoso Hay Equipo de TyC Sports recibe OLGA para disputar un partido picante.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129132402 +0000" stop="20261129134654 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">VAR 5: Falaschi 1</title>
-    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129134654 +0000" stop="20261129141552 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">VAR 5: Falaschi 2</title>
-    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261129141552 +0000" stop="20261129144250 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">VAR 5: Falaschi 3</title>
-    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
-    <category lang="es">Deportes</category>
-  </programme>
   <programme start="20261129144250 +0000" stop="20261129145452 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">VAR 5: Falaschi 4</title>
     <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
@@ -6704,7 +6502,72 @@
     <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261130024242 +0000" stop="20261130025424 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261130024242 +0000" stop="20261130025444 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">VAR 5: Falaschi 4</title>
+    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130025444 +0000" stop="20261130041332 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Atletico Tucuman vs. Platense 2026 Copa Argentina</title>
+    <desc lang="es">Platense se levantó, llevó el encuentro a los penales y clasificó a las final de la Copa Argentina</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130041332 +0000" stop="20261130054259 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Atletico Tucuman vs. Platense 2026 Copa Argentina</title>
+    <desc lang="es">Platense se levantó, llevó el encuentro a los penales y clasificó a las final de la Copa Argentina</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130054259 +0000" stop="20261130064939 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Argentinos Juniors vs. Independiente Rivadavia 2026 Liga Profesional 2</title>
+    <desc lang="es">El Bicho ganó en La Paternal 1-0 frente a Independiente Rivadavia con gol de Prieto.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130064939 +0000" stop="20261130075413 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Argentinos Juniors vs. Independiente Rivadavia 2026 Liga Profesional 2</title>
+    <desc lang="es">El Bicho ganó en La Paternal 1-0 frente a Independiente Rivadavia con gol de Prieto.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130075413 +0000" stop="20261130090619 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 River Plate vs. Racing 2026 Liga Profesional 2</title>
+    <desc lang="es">River fue más certero en el Monumental y venció 1-0 a Racing en un cruce determinante de la fecha.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130090619 +0000" stop="20261130100847 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 River Plate vs. Racing 2026 Liga Profesional 2</title>
+    <desc lang="es">River fue más certero en el Monumental y venció 1-0 a Racing en un cruce determinante de la fecha.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130100847 +0000" stop="20261130111533 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Independiente vs. Boca Juniors 2026 Liga Profesional 2</title>
+    <desc lang="es">En un clásico caliente en Avellaneda, Boca festejó por la mínima y superó 1-0 a Independiente.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130111533 +0000" stop="20261130122142 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Independiente vs. Boca Juniors 2026 Liga Profesional 2</title>
+    <desc lang="es">En un clásico caliente en Avellaneda, Boca festejó por la mínima y superó 1-0 a Independiente.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130122142 +0000" stop="20261130132346 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">Hay Equipo vs. Olga 1</title>
+    <desc lang="es">El famoso Hay Equipo de TyC Sports recibe OLGA para disputar un partido picante.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130132346 +0000" stop="20261130134638 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">VAR 5: Falaschi 1</title>
+    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130134638 +0000" stop="20261130141536 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">VAR 5: Falaschi 2</title>
+    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130141536 +0000" stop="20261130144234 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">VAR 5: Falaschi 3</title>
+    <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261130144234 +0000" stop="20261130145416 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">VAR 5: Falaschi 4</title>
     <desc lang="es">Los mejores especiales de Automovilismo de TyC Sports</desc>
     <category lang="es">Deportes</category>
