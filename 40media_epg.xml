@@ -39,40 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261205030153 +0000" stop="20261205031315 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Pim y Charlie salvan a la Madre Naturaleza</sub-title>
-    <desc lang="es">Está en el maldito título, hermano - léelo y tendrás una idea de lo que sucede... Paz y amor.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/75cdde500b64ff096226c9ef9ac8dfc4?w=400" />
-  </programme>
-  <programme start="20261205031315 +0000" stop="20261205033110 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El regreso de Squim</sub-title>
-    <desc lang="es">Después de comprar un espejo mágico, Pim conoce a Squim. Charlie se mete a fondo en lugares muy oscuros de Internet... MUY oscuros.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/221e2cd91b30494f4b454605f9204612?w=400" />
-  </programme>
-  <programme start="20261205033110 +0000" stop="20261205040003 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">¡Caos, camiones y caramelos!</sub-title>
-    <desc lang="es">La pandilla debe ir tras los bandidos de miel en un reino de caramelos. Pomni ayuda a un forajido digital a resolver una pegajosa crisis de identidad.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fa62b4114b369890b44b493a3f7c6628?w=400" />
-  </programme>
-  <programme start="20261205040003 +0000" stop="20261205044939 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Rotura</sub-title>
-    <desc lang="es">Hank trata de recobrar la compostura tras su encuentro con Tuco. Mientras, Jesse forma una pandilla para distribuir más producto por la ciudad.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/de51639d282ee9354335f55b0c7299b8?w=400" />
-  </programme>
-  <programme start="20261205044939 +0000" stop="20261205065015 +0000" channel="entchannel">
-    <title lang="es">Belleza Americana</title>
-    <desc lang="es">Lester Burnham, un cuarentón en crisis, cansado de su trabajo y de su mujer Carolyn, despierta de su letargo cuando conoce a la atractiva amiga de su hija, a la que intentará impresionar a toda costa.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/98687bb6f9f7b3ee4bec7ad42e6f103b?w=400" />
-  </programme>
   <programme start="20261205065015 +0000" stop="20261205090331 +0000" channel="entchannel">
     <title lang="es">J. Edgar</title>
     <desc lang="es">En 1924, con sólo 29 años, J. Edgar Hoover fue nombrado director general del FBI para que reorganizara la institución. Obsesionado con detener a comunistas, gángsters, delincuentes y a cualquiera que fuera un peligro para la nación, Hoover ocupó el cargo hasta su muerte en 197...</desc>
@@ -737,24 +703,6 @@
     <desc lang="es">Para conservar su puesto de trabajo en la Planta Nuclear, Homero necesita tener un titulo universitario, así que empieza a asistir a las clases y allí conoce a tres nerds que le ayudan a aprobar mientras Homero les ayuda a ellos a ser expulsados de la universidad.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0683848a373aa57b2519f61a0c496187?w=400" />
-  </programme>
-  <programme start="20261205025929 +0000" stop="20261205043150 +0000" channel="entfamily">
-    <title lang="es">Matilda</title>
-    <desc lang="es">La historia de una maravillosa niña, que resulta ser una genio, y su maravillosa profesora contra los peores padres de la historia y la peor directora de escuela que nadie se pueda imaginar.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b209f984b562b7560142115a370acc9b?w=400" />
-  </programme>
-  <programme start="20261205043150 +0000" stop="20261205055849 +0000" channel="entfamily">
-    <title lang="es">Pocahontas</title>
-    <desc lang="es">La historia viene gloriosamente a la vida en la historia épica de Disney sobre el amor y la aventura en el Nuevo Mundo. Pocahontas es una mujer nativa americana cuyo padre ha arreglado para que ella se case con el mejor guerrero de su pueblo. Pero una visión le dice que el cam...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e8fd76eda77e3e457f31cc595b435cc1?w=400" />
-  </programme>
-  <programme start="20261205055849 +0000" stop="20261205073716 +0000" channel="entfamily">
-    <title lang="es">Alguien como tú</title>
-    <desc lang="es">Dawson, un joven arquitecto, pierde a su mejor amiga, London. Afligido por la trágica pérdida, Dawson emprende una búsqueda imposible, la de la hermana gemela secreta de London. Pero en el camino, Dawson nunca planeó enamorarse.</desc>
-    <category lang="es">Romance</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/24e7606bccf8e511315913c4b3124123?w=400" />
   </programme>
   <programme start="20261205073716 +0000" stop="20261205090147 +0000" channel="entfamily">
     <title lang="es">Frankenweenie</title>
@@ -2623,18 +2571,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261205025836 +0000" stop="20261205044816 +0000" channel="entmovies">
-    <title lang="es">Arma Mortal 2</title>
-    <desc lang="es">La pareja de policías formada por Martin Riggs y su compañero Roger Murtaugh se enfrenta ahora a una poderosa organización sudafricana de traficantes de droga que opera en Estados Unidos. Su misión principal es la de proteger al testigo Leo Getz, un alocado contable que ha bla...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/61851581c28c9a2384bc2ea187124dbc?w=400" />
-  </programme>
-  <programme start="20261205044816 +0000" stop="20261205064752 +0000" channel="entmovies">
-    <title lang="es">Guerra sin reglas</title>
-    <desc lang="es">El ejército británico recluta a un pequeño grupo de soldados de élite para atacar a los nazis detrás de las líneas enemigas durante la Segunda Guerra Mundial.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0970ed2170335d24bcc2fed747f212bd?w=400" />
-  </programme>
   <programme start="20261205064752 +0000" stop="20261205085953 +0000" channel="entmovies">
     <title lang="es">Francotirador</title>
     <desc lang="es">Chris Kyle es francotirador en Irak. A medida que el marine hace su trabajo con patriotismo y gran precisión, se convierte en un importante objetivo para el enemigo. Mientras tanto, su familia espera recibirlo en casa con vida.</desc>
@@ -3126,41 +3062,6 @@
     <desc lang="es">El guionista Peter Appleton se ve obligado a huir de Hollywood a causa de la caza de brujas emprendida por el senador McCarthy en la década de 1950. Tras sufrir un accidente de coche que le provoca amnesia, es rescatado por los habitantes de un pueblo.</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a3041a506ca2b317fb6ae80af6d81a78?w=400" />
-  </programme>
-  <programme start="20261205030343 +0000" stop="20261205050025 +0000" channel="entdrama">
-    <title lang="es">Fallout</title>
-    <sub-title lang="es">El comienzo</sub-title>
-    <desc lang="es">Guerra...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/32f2bc0fe56fcd7d6f45210b7b8911fe?w=400" />
-  </programme>
-  <programme start="20261205050025 +0000" stop="20261205060153 +0000" channel="entdrama">
-    <title lang="es">Call of the Night</title>
-    <sub-title lang="es">7.ª noche: Descendencia</sub-title>
-    <desc lang="es">Ko se refugia de un aguacero y conoce a una chica con un pasatiempo inquietante y un plan escalofriante.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5707c62b5294ad29461e669107c9e1bb?w=400" />
-  </programme>
-  <programme start="20261205060153 +0000" stop="20261205063608 +0000" channel="entdrama">
-    <title lang="es">Barry</title>
-    <sub-title lang="es">se necesita un psicópata</sub-title>
-    <desc lang="es">¡Demonios!</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c322e222744d1ed2f4da514c2b4ca259?w=400" />
-  </programme>
-  <programme start="20261205063608 +0000" stop="20261205073122 +0000" channel="entdrama">
-    <title lang="es">American Crime Story</title>
-    <sub-title lang="es">Episodio 6</sub-title>
-    <desc lang="es">Tensions rise as the defense starts taking aims at racial implications in the case, and as Marcia faces an ongoing divorce and negative representation in the media.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2cd567326a9f798b146785723d5fe93b?w=400" />
-  </programme>
-  <programme start="20261205073122 +0000" stop="20261205082703 +0000" channel="entdrama">
-    <title lang="es">Goliat: Poder y debilidad</title>
-    <sub-title lang="es">Episodio 6</sub-title>
-    <desc lang="es">Billy has to go to great lengths to secure his physical evidence's safety and preserve his witnesses' credibility.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/189e2c0db8c4fd373a11375514ea35fc?w=400" />
   </programme>
   <programme start="20261205082703 +0000" stop="20261205100024 +0000" channel="entdrama">
     <title lang="es">Siempre a tu Lado: Hachiko</title>
@@ -3769,18 +3670,6 @@
     <desc lang="es">La situación del cuarentón y puritano Cal Weaver es perfecta: tiene un buen trabajo, una bonita casa y unos hijos estupendos y está casado con el amor de su adolescencia. Sin embargo, cuando Cal se entera de que su esposa, Emily, le ha engañado y quiere divorciarse, su vida ‘p...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd94e0980d0c3aa397e5853daa4f35e1?w=400" />
-  </programme>
-  <programme start="20261205025853 +0000" stop="20261205043322 +0000" channel="entclassic">
-    <title lang="es">Fargo: Secuestro Voluntario</title>
-    <desc lang="es">Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunsta...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1405076588e77a0ff546fc9f2f67a3da?w=400" />
-  </programme>
-  <programme start="20261205043322 +0000" stop="20261205063956 +0000" channel="entclassic">
-    <title lang="es">The Birdcage</title>
-    <desc lang="es">A gay cabaret owner and his drag queen companion agree to put up a false straight front so that their son can introduce them to his fiancée's right-wing, conservative parents.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d5be884ca96b362d402f5bd3b128e13c?w=400" />
   </programme>
   <programme start="20261205063956 +0000" stop="20261205085955 +0000" channel="entclassic">
     <title lang="es">Aliens: El Regreso</title>
@@ -4527,18 +4416,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f2c0b59e287f516c89b90826546aa963?w=400" />
   </programme>
-  <programme start="20261205025833 +0000" stop="20261205043236 +0000" channel="entlife">
-    <title lang="es">El Despertar de los Muertos</title>
-    <desc lang="es">La vida de Shaun es un callejón sin salida. Se pasa la vida en la taberna local con su amigo íntimo Ed, discute con su madre y descuida a su novia, Liz. Cuando Liz le deja plantado. Shaun decide, finalmente, poner su vida en orden. Tiene que reconquistar el corazón de su novia...</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/40305578a668e64c202695ba61ac3674?w=400" />
-  </programme>
-  <programme start="20261205043236 +0000" stop="20261205070410 +0000" channel="entlife">
-    <title lang="es">Sin novedad en el frente</title>
-    <desc lang="es">Cuando Paul, de 17 años, se une al frente occidental en la Primera Guerra Mundial, su entusiasmo se derrumba rápidamente ante la dura realidad de la vida en las trincheras.</desc>
-    <category lang="es">Bélica</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a7dff963ced184fc1133e99199126608?w=400" />
-  </programme>
   <programme start="20261205070410 +0000" stop="20261205085955 +0000" channel="entlife">
     <title lang="es">Crimen perfecto</title>
     <desc lang="es">Willy Beachum es un joven y ambicioso fiscal cuya carrera está empezando a despegar. Por otra parte, Ted Crawford es un ingeniero de mediana edad que acaba de disparar a su mujer a sangre fría. El destino los enfrentará en el consiguiente juicio. Crawford resulta ser un indivi...</desc>
@@ -5111,18 +4988,6 @@
     <category lang="es">Historia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/952c9fd4daae91e40e783afaa983183c?w=400" />
   </programme>
-  <programme start="20261205035925 +0000" stop="20261205053930 +0000" channel="entextreme">
-    <title lang="es">Los indestructibles</title>
-    <desc lang="es">Barney Ross lidera una banda de mercenarios altamente capacitados, incluido el entusiasta de los cuchillos Lee Christmas, un experto en artes marciales, especialista en armas pesadas, demolicionista y un francotirador de cañón suelto. Cuando el misterioso Sr. Church encarga al...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4b7994468ec02b7e342fdc4eaf9009f6?w=400" />
-  </programme>
-  <programme start="20261205053930 +0000" stop="20261205072440 +0000" channel="entextreme">
-    <title lang="es">X</title>
-    <desc lang="es">En 1979, un grupo de jóvenes cineastas se propusieron hacer una película para adultos en la zona rural de Texas, pero cuando sus anfitriones solitarios y ancianos los atrapan en el acto, el elenco pronto se encuentra en una lucha desesperada por sus vidas.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7e68bb5d3a2bfbbe0f0395be39513dce?w=400" />
-  </programme>
   <programme start="20261205072440 +0000" stop="20261205085955 +0000" channel="entextreme">
     <title lang="es">Mad Max: Salvajes de Autopista</title>
     <desc lang="es">En un futuro posnuclear, Max Rockatansky, un policía encargado de la vigilancia de una autopista, tendrá que vérselas con unos criminales que actúan como vándalos, sembrando el pánico por las carreteras. Cuando, durante una persecución, Max acaba con Nightrider, el líder del v...</desc>
@@ -5602,18 +5467,6 @@
     <desc lang="es">Después de que Rocky va la distancia con el campeón Apolo Creed, ambo intento de poner la lucha detrás de ellos y circular. Rocky se instala con Adrian, pero no puede reunir su vida fuera del anillo, mientras Creed busca una revancha para restaurar su reputación. Bastante pron...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a9c19a0032fb79ae5ec57a81859b2542?w=400" />
-  </programme>
-  <programme start="20261205025949 +0000" stop="20261205043700 +0000" channel="entcomedy">
-    <title lang="es">¿Qué Pasó Ayer? Parte III</title>
-    <desc lang="es">Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida, pues que cuando estos chicos salen a la carretera, y sobre todo cuando aparece Chow… la suerte está ec...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8cbc7bbbe3738172e3e49345b5bc2bce?w=400" />
-  </programme>
-  <programme start="20261205043700 +0000" stop="20261205063828 +0000" channel="entcomedy">
-    <title lang="es">Trainspotting 2</title>
-    <desc lang="es">Han pasado 20 años desde que Mark Renton abandonara Escocia, y la heroína. Ahora, Renton vuelve a su Edimburgo natal con el objetivo de rehacer su vida y reencontrarse con sus amigos de toda la vida: David "Spud" Murphy, y Simon "Sick Boy" Williamson; al mismo tiempo que Franc...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/841f6d66ba6aea56937c253c327b2fae?w=400" />
   </programme>
   <programme start="20261205063828 +0000" stop="20261205085955 +0000" channel="entcomedy">
     <title lang="es">El Mundo Según Garp</title>
@@ -6485,47 +6338,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6ffac75f709ad98a2ed4935a317cb7a7?w=400" />
   </programme>
-  <programme start="20261205052233 +0000" stop="20261205054543 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205054543 +0000" stop="20261205074621 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205074621 +0000" stop="20261205085149 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205085149 +0000" stop="20261205095510 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205095510 +0000" stop="20261205105620 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205105620 +0000" stop="20261205115818 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205115818 +0000" stop="20261205130305 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205130305 +0000" stop="20261205140439 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261205140439 +0000" stop="20261205152741 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261205145359 +0000" stop="20261205152741 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
     <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
     <category lang="es">Deportes</category>
@@ -6590,7 +6403,57 @@
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261206055603 +0000" stop="20261206075621 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261206055603 +0000" stop="20261206075641 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206075641 +0000" stop="20261206090209 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206090209 +0000" stop="20261206100530 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206100530 +0000" stop="20261206110640 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206110640 +0000" stop="20261206120838 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206120838 +0000" stop="20261206131325 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206131325 +0000" stop="20261206141459 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206141459 +0000" stop="20261206153801 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206153801 +0000" stop="20261206164843 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206164843 +0000" stop="20261206180113 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261206180113 +0000" stop="20261206200131 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
