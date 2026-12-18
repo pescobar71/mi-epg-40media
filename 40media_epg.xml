@@ -39,34 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261218030135 +0000" stop="20261218031254 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Charlie y Pim contra el alienígena</sub-title>
-    <desc lang="es">Este episodio cuenta la historia de un niño de treinta y cuatro años llamado Pim, que se propone salvar a su madre en Marte.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/01b3facc51b2c9bd1a99dd00e4fc2e10?w=400" />
-  </programme>
-  <programme start="20261218031254 +0000" stop="20261218033000 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">La joya mágica</sub-title>
-    <desc lang="es">El Jefe y Pim luchan por sus vidas en un mundo misterioso llamado Spamtopia. Mientras tanto, Charlie confronta a Allan por algo serio.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/65b099cd9c20855d3b30c42ea80ccaa6?w=400" />
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040146 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Piloto</sub-title>
-    <desc lang="es">Atrapada en el Circo Digital y ansiosa por escapar, Pomni conoce a otras personas transformadas en caricaturas y a Caine, el excéntrico director del circo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/aa706a6f2d5c9d24dcf233855e516a3c?w=400" />
-  </programme>
-  <programme start="20261218040146 +0000" stop="20261218044953 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">No más</sub-title>
-    <desc lang="es">Tras el desastre aéreo de Albuquerque, Skyler obliga a Walt a mudarse, mientras la estadía de Jesse en rehabilitación lo ayuda a aceptar su rol en el fatal choque aéreo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d5eb9d5669a548c1870ab5efcc700c7?w=400" />
-  </programme>
   <programme start="20261218044953 +0000" stop="20261218072559 +0000" channel="entchannel">
     <title lang="es">Escándalo Americano</title>
     <desc lang="es">Estado de Nueva York, años setenta. Irving Rosenfeld, un brillante estafador, y su inteligente y seductora compañera Sydney Prosser se ven obligados a trabajar para un tempestuoso agente del FBI, Richie DiMaso, que sin querer los arrastra al peligroso mundo de la política y la...</desc>
@@ -719,13 +691,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/29ca5e63d8844da402a2966b7a5dc3e6?w=400" />
   </programme>
-  <programme start="20261218025903 +0000" stop="20261218042929 +0000" channel="entfamily">
-    <title lang="es">WALL·E</title>
-    <desc lang="es">En un futuro lejano, un pequeño robot recolector de residuos se embarca inadvertidamente en un viaje espacial que decidirá en última instancia el destino de la humanidad.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c9ee450188ad8785d20dafd9e4c59bda?w=400" />
-  </programme>
-  <programme start="20261218042929 +0000" stop="20261218065220 +0000" channel="entfamily">
+  <programme start="20261218043412 +0000" stop="20261218065220 +0000" channel="entfamily">
     <title lang="es">Sensatez y sentimientos</title>
     <desc lang="es">La señora Dashwood, Elinor, Marianne y Margaret, son tres hermanas del segundo matrimonio del señor Dashwood. Cuando este muere, deja toda la herencia al hijo de su primer matrimonio. Las Dashwood, se quedan un corto tiempo en la que era su casa, donde conocen a Edward Ferrars...</desc>
     <category lang="es">Drama</category>
@@ -2570,13 +2536,7 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261218025753 +0000" stop="20261218043027 +0000" channel="entmovies">
-    <title lang="es">48 horas más</title>
-    <desc lang="es">El agente Jack de la policía de San Francisco lleva cinco años investigando a un presunto jefe del crimen organizado llamado El Témpano, pero, después de un tiroteo en el que resulta muerto un inocente, es suspendido del servicio por Asuntos Internos. Entonces sólo tendrá 48 h...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0523ec725fa8ee18f6410fbb1ec677e4?w=400" />
-  </programme>
-  <programme start="20261218043027 +0000" stop="20261218065012 +0000" channel="entmovies">
+  <programme start="20261218043531 +0000" stop="20261218065012 +0000" channel="entmovies">
     <title lang="es">El Conjuro 2</title>
     <desc lang="es">En está ocasión, Lorraine y Ed Warren viajan al norte de Londres para ayudar a una madre soltera que cría a cuatro hijos sola en una casa plagada de espíritus malignos.</desc>
     <category lang="es">Terror</category>
@@ -3038,20 +2998,6 @@
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/159fc01587751112da8fe577c5f4589b?w=400" />
   </programme>
-  <programme start="20261218030214 +0000" stop="20261218040128 +0000" channel="entdrama">
-    <title lang="es">The Last of Us</title>
-    <sub-title lang="es">Cuando Más Necesitamos</sub-title>
-    <desc lang="es">Ellie se topa con un vengativo grupo de supervivientes y llama la atención de su líder. Un debilitado Joel se enfrenta a una nueva amenaza.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d68aaef5fda9722d75957b1ee6071784?w=400" />
-  </programme>
-  <programme start="20261218040128 +0000" stop="20261218050111 +0000" channel="entdrama">
-    <title lang="es">MINDHUNTER</title>
-    <sub-title lang="es">Episodio 8</sub-title>
-    <desc lang="es">Bill y Wendy entrevistan a candidatos para sumar un cuarto integrante al equipo. Una serie de quejas sobre el extraño hábito de un director de escuela intriga a Holden.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4771fc6753a9ebf7ea89f47353c6a21b?w=400" />
-  </programme>
   <programme start="20261218050111 +0000" stop="20261218060158 +0000" channel="entdrama">
     <title lang="es">Big Little Lies</title>
     <sub-title lang="es">Episodio 2</sub-title>
@@ -3073,253 +3019,260 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4f30f0d3ee971c6680a275e89dd363ad?w=400" />
   </programme>
-  <programme start="20261218075035 +0000" stop="20261218085038 +0000" channel="entdrama">
+  <programme start="20261218075035 +0000" stop="20261218085048 +0000" channel="entdrama">
     <title lang="es">RIPLEY</title>
     <sub-title lang="es">VI: UN OBJETO CONTUNDENTE</sub-title>
     <desc lang="es">Un descubrimiento escalofriante lleva a la policía de Roma hasta la puerta de Tom, lo que da inicio a un juego de persecución con el principal investigador.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cb01362650ceaf30781fd2acae13ccbd?w=400" />
   </programme>
-  <programme start="20261218085038 +0000" stop="20261218111011 +0000" channel="entdrama">
+  <programme start="20261218085048 +0000" stop="20261218111021 +0000" channel="entdrama">
     <title lang="es">Apolo 13</title>
     <desc lang="es">El Apolo 13 inicia su viaje a la luna en abril de 1970. Cuando la tripulación está a punto de llegar a su destino, una explosión en el espacio les hace perder oxígeno, energía y el curso de la nave... Todo se convierte en una situación desesperada para los tres hombres tripula...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5fd400790bfd74d9ce2ade2a2970ebed?w=400" />
   </programme>
-  <programme start="20261218111011 +0000" stop="20261218131332 +0000" channel="entdrama">
+  <programme start="20261218111021 +0000" stop="20261218131342 +0000" channel="entdrama">
     <title lang="es">Ahora son 13</title>
     <desc lang="es">Danny Ocean (George Clooney) y su banda preparan un ambicioso y arriesgado plan para robar un casino. Su único objetivo, en este caso, es defender a uno de los suyos, que ha sido engañado por Willy Bank (Al Pacino), el despiadado dueño del casino.</desc>
     <category lang="es">Crimen</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9d38b13fd050768e850e2b843727bf20?w=400" />
   </programme>
-  <programme start="20261218131332 +0000" stop="20261218143424 +0000" channel="entdrama">
+  <programme start="20261218131342 +0000" stop="20261218143434 +0000" channel="entdrama">
     <title lang="es">¿Y dónde está el policía? 33⅓: El insulto final</title>
     <desc lang="es">Frank Drebin sale de su retiro para ayudar al Escuadrón Policial a infiltrarse en una banda de terroristas que planean detonar una bomba en los Premios de la Academia.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/58a2e0b1f42ff76ed43f53530824da11?w=400" />
   </programme>
-  <programme start="20261218143424 +0000" stop="20261218162058 +0000" channel="entdrama">
+  <programme start="20261218143434 +0000" stop="20261218162108 +0000" channel="entdrama">
     <title lang="es">Ip Man 3</title>
     <desc lang="es">Una banda de criminales dirigidos por un constructor ambicioso intentan desalojar la escuela local pero el maestro Ip Man no está dispuesto a ceder. Paralelamente, un nuevo maestro de Wing Chun ha llegado a la ciudad.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/dcdebbff2d7a70671bdcb28d6656596b?w=400" />
   </programme>
-  <programme start="20261218162058 +0000" stop="20261218185212 +0000" channel="entdrama">
+  <programme start="20261218162108 +0000" stop="20261218185222 +0000" channel="entdrama">
     <title lang="es">Batman: El caballero de la noche</title>
     <desc lang="es">Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/21c0c35622e19cdbb2bf4a73c363c38f?w=400" />
   </programme>
-  <programme start="20261218185212 +0000" stop="20261218202542 +0000" channel="entdrama">
+  <programme start="20261218185222 +0000" stop="20261218202552 +0000" channel="entdrama">
     <title lang="es">Siempre a tu Lado: Hachiko</title>
     <desc lang="es">Basada en una historia real. Un profesor de universidad adopta a un perro vagabundo en una estación del tren. Tras recabar información sobre el animal, el profesor descubre que el perro iba a los andenes a diario durante semanas para esperar el regreso de su amo, pero éste hab...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/03e63c6290858e9b1d35ce285bc9d8d6?w=400" />
   </programme>
-  <programme start="20261218202542 +0000" stop="20261218222103 +0000" channel="entdrama">
+  <programme start="20261218202552 +0000" stop="20261218222113 +0000" channel="entdrama">
     <title lang="es">Milagro en la Calle 34</title>
     <desc lang="es">Durante un desfile navideño organizado por los grandes almacenes Macy, el hombre que encarna a Santa Claus es sustituido por indisposición. Un anciano llamado Kris se ofrece a la señora Walker, responsable del desfile, para encarnar a Santa Claus. Después del desfile es contra...</desc>
     <category lang="es">Fantasía</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/feface03d1ad83e39b6e303ec20ab030?w=400" />
   </programme>
-  <programme start="20261218222103 +0000" stop="20261219005230 +0000" channel="entdrama">
+  <programme start="20261218222113 +0000" stop="20261219005240 +0000" channel="entdrama">
     <title lang="es">El imperio del sol</title>
     <desc lang="es">En diciembre de 1941, el ejército japonés ocupa Shanghai. A partir de ese momento, la privilegiada vida que ha llevado James Graham, un niño inglés de clase alta, llega a su fin. Es separado de sus padres y confinado en un campo de concentración próximo a un aeropuerto militar...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/05a166b711985d6163c5770dc308a610?w=400" />
   </programme>
-  <programme start="20261219005230 +0000" stop="20261219030020 +0000" channel="entdrama">
+  <programme start="20261219005240 +0000" stop="20261219030000 +0000" channel="entdrama">
     <title lang="es">El embajador del miedo</title>
     <desc lang="es">An American POW in the Korean War is brainwashed as an unwitting assassin for an international Communist conspiracy.</desc>
     <category lang="es">Suspense</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c5e100cf8853d708225568e13db69b85?w=400" />
   </programme>
-  <programme start="20261219030020 +0000" stop="20261219050014 +0000" channel="entdrama">
+  <programme start="20261219030000 +0000" stop="20261219050001 +0000" channel="entdrama">
     <title lang="es">Fallout</title>
     <sub-title lang="es">La trampa</sub-title>
     <desc lang="es">¿Qué sucede cuando los granjeros tienen más poder que el sheriff?</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/376772b4d52f23edeeb4711f1e16c274?w=400" />
   </programme>
-  <programme start="20261219050014 +0000" stop="20261219060152 +0000" channel="entdrama">
+  <programme start="20261219050001 +0000" stop="20261219060147 +0000" channel="entdrama">
     <title lang="es">Call of the Night</title>
     <sub-title lang="es">7.ª noche: Descendencia</sub-title>
     <desc lang="es">Ko se refugia de un aguacero y conoce a una chica con un pasatiempo inquietante y un plan escalofriante.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5707c62b5294ad29461e669107c9e1bb?w=400" />
   </programme>
-  <programme start="20261219060152 +0000" stop="20261219063242 +0000" channel="entdrama">
+  <programme start="20261219060147 +0000" stop="20261219063238 +0000" channel="entdrama">
     <title lang="es">Barry</title>
     <sub-title lang="es">Episodio 6</sub-title>
     <desc lang="es">Barry tries to fly solo at a remote airstrip, but Taylor still wants in; Vacha looks to exact revenge on the man who killed his brother, despite Pazar's hands-off orders; Moss tries to end her association with Gene, but finds hers...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d2c5f48110f5f74c1ebbca3bd2b7c93?w=400" />
   </programme>
-  <programme start="20261219063242 +0000" stop="20261219073147 +0000" channel="entdrama">
+  <programme start="20261219063238 +0000" stop="20261219073158 +0000" channel="entdrama">
     <title lang="es">American Crime Story</title>
     <sub-title lang="es">Episodio 8</sub-title>
     <desc lang="es">The jury become tired and restless as the case continues, meanwhile the defence juggle with the idea of putting OJ on the stands</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/caf7cb8d002982f40b2d6b6e4c61c9fb?w=400" />
   </programme>
-  <programme start="20261219073147 +0000" stop="20261219083126 +0000" channel="entdrama">
+  <programme start="20261219073158 +0000" stop="20261219083137 +0000" channel="entdrama">
     <title lang="es">Goliat: Poder y debilidad</title>
     <sub-title lang="es">Episodio 8</sub-title>
     <desc lang="es">The trial concludes as former partners and old friends have their final showdown in court.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bcd85a87082c5867f1e45a90d6c44991?w=400" />
   </programme>
-  <programme start="20261219083126 +0000" stop="20261219104631 +0000" channel="entdrama">
+  <programme start="20261219083137 +0000" stop="20261219104632 +0000" channel="entdrama">
     <title lang="es">Batman inicia</title>
     <desc lang="es">Después de entrenar con su mentor, Batman comienza su lucha para liberar a Ciudad Gótica de la corrupción.</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/46fa80f1269ade7fa1f32aeccdae0ba5?w=400" />
   </programme>
-  <programme start="20261219104631 +0000" stop="20261219124536 +0000" channel="entdrama">
+  <programme start="20261219104632 +0000" stop="20261219124617 +0000" channel="entdrama">
     <title lang="es">Insomnia</title>
     <desc lang="es">Will Dormer, un veterano detective de Los Ángeles, viaja a un pequeño pueblo de Alaska con su compañero Hap para investigar el asesinato de una chica de 17 años. En Los Ángeles queda pendiente un oscuro asunto que les incumbe a los dos. Una vez en Alaska, entran en contacto co...</desc>
     <category lang="es">Suspense</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9a36106054602fa9f8d839789f4774fe?w=400" />
   </programme>
-  <programme start="20261219124536 +0000" stop="20261219142452 +0000" channel="entdrama">
+  <programme start="20261219124617 +0000" stop="20261219142451 +0000" channel="entdrama">
     <title lang="es">Cars 3</title>
     <desc lang="es">La elegante corredora Cruz Ramirez ayudará al veterano campeón Rayo McQueen a regresar a la pista enfrentando a una nueva generación de corredores de alta tecnología. Pronto, Rayo McQueen demostrará que sigue siendo el mejor del mundo.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/10dec0a1546f5583a7f1f19d150d1a1e?w=400" />
   </programme>
-  <programme start="20261219142452 +0000" stop="20261219160140 +0000" channel="entdrama">
+  <programme start="20261219142451 +0000" stop="20261219160116 +0000" channel="entdrama">
     <title lang="es">Dr. Cable: El desastre llama a la puerta</title>
     <desc lang="es">Steven Kovacs es un joven que acaba de romper con su novia y que pretende instalar en su casa un servicio de televisión por cable de forma gratuita. Pero Kovacs se encuentra con un instalador un tanto peculiar, que busca incansablemente un amigo con el que compartir su vida. D...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/987a16a200d55cf01e14840db89ff9d0?w=400" />
   </programme>
-  <programme start="20261219160140 +0000" stop="20261219175053 +0000" channel="entdrama">
+  <programme start="20261219160116 +0000" stop="20261219175028 +0000" channel="entdrama">
     <title lang="es">La Increíble Vida de Walter Mitty</title>
     <desc lang="es">Walter Mitty, editor fotográfico de la revista Life, lleva toda una vida evadiendo el aburrimiento cotidiano mediante pequeñas "vacaciones mentales", durante las cuales sueña que protagoniza fantásticas aventuras imaginarias. Sin embargo, una misteriosa mujer lo conduce a una...</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5fb23b1780f2acbbb092586711fc6f25?w=400" />
   </programme>
-  <programme start="20261219175053 +0000" stop="20261219200825 +0000" channel="entdrama">
+  <programme start="20261219175028 +0000" stop="20261219200827 +0000" channel="entdrama">
     <title lang="es">Sensatez y sentimientos</title>
     <desc lang="es">La señora Dashwood, Elinor, Marianne y Margaret, son tres hermanas del segundo matrimonio del señor Dashwood. Cuando este muere, deja toda la herencia al hijo de su primer matrimonio. Las Dashwood, se quedan un corto tiempo en la que era su casa, donde conocen a Edward Ferrars...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c9a3a1017193e2b3018cc4553985459?w=400" />
   </programme>
-  <programme start="20261219200825 +0000" stop="20261219222744 +0000" channel="entdrama">
+  <programme start="20261219200827 +0000" stop="20261219222759 +0000" channel="entdrama">
     <title lang="es">Apolo 13</title>
     <desc lang="es">El Apolo 13 inicia su viaje a la luna en abril de 1970. Cuando la tripulación está a punto de llegar a su destino, una explosión en el espacio les hace perder oxígeno, energía y el curso de la nave... Todo se convierte en una situación desesperada para los tres hombres tripula...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5fd400790bfd74d9ce2ade2a2970ebed?w=400" />
   </programme>
-  <programme start="20261219222744 +0000" stop="20261220004149 +0000" channel="entdrama">
+  <programme start="20261219222759 +0000" stop="20261220004223 +0000" channel="entdrama">
     <title lang="es">El gran Gatsby</title>
     <desc lang="es">Nueva York, años 20. En la alta sociedad norteamericana, llama la atención la presencia de Jay Gatsby, un hombre misterioso e inmensamente rico, al que todos consideran un advenedizo, lo que no impide que acudan a sus fastuosas fiestas en su gran mansión de Long Island. Gatsby...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cc142103d55d2dc02f1a7d2eaecda91c?w=400" />
   </programme>
-  <programme start="20261220004149 +0000" stop="20261220030251 +0000" channel="entdrama">
+  <programme start="20261220004223 +0000" stop="20261220030243 +0000" channel="entdrama">
     <title lang="es">Un mundo perfecto</title>
     <desc lang="es">Un niño secuestrado entabla amistad con su captor: un convicto fugitivo que huye de la ley, perseguido por un honorable mariscal de EE.UU.</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/05186b77bca6d39c7a497750055fe61b?w=400" />
   </programme>
-  <programme start="20261220030251 +0000" stop="20261220040253 +0000" channel="entdrama">
+  <programme start="20261220030243 +0000" stop="20261220040244 +0000" channel="entdrama">
     <title lang="es">Hermanos de Sangre</title>
     <sub-title lang="es">¿Por Qué Peleamos?</sub-title>
     <desc lang="es">La Compañía Easy cruza hacia Alemania y descubre el campo de concentración de Kaufering cerca de Landsberg. Está narrado desde el punto de vista de Lewis Nixon.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/82f869561e28a13c62fb9a816df4f8d6?w=400" />
   </programme>
-  <programme start="20261220040253 +0000" stop="20261220050527 +0000" channel="entdrama">
+  <programme start="20261220040244 +0000" stop="20261220050519 +0000" channel="entdrama">
     <title lang="es">Hermanos de Sangre</title>
     <sub-title lang="es">Puntos</sub-title>
     <desc lang="es">La Compañía Easy captura el Nido del Águila (Kehlsteinhaus) de Hitler, acaba la guerra en Europa y ahora los hombres de la Easy se preparan para ser trasladados al Teatro del Pacífico para ayudar a vencer al Japón. Afortunadamente, la guerra finaliza y los hombres de la Compañ...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2676f303d3dc7221334f7274f65c80b2?w=400" />
   </programme>
-  <programme start="20261220050527 +0000" stop="20261220060002 +0000" channel="entdrama">
+  <programme start="20261220050519 +0000" stop="20261220055953 +0000" channel="entdrama">
     <title lang="es">Jack Ryan</title>
     <sub-title lang="es">El lobo</sub-title>
     <desc lang="es">A medida que Jack y Cathy se acercan más, la doble vida de Jack se pone a prueba. Una demostración de fuerza de Suleiman se suma a sus filas y lo acerca un paso más a su próximo ataque.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/909fb0f8bf8aac0b2885fb7f9ba9b468?w=400" />
   </programme>
-  <programme start="20261220060002 +0000" stop="20261220070013 +0000" channel="entdrama">
+  <programme start="20261220055953 +0000" stop="20261220070005 +0000" channel="entdrama">
     <title lang="es">The Pacific</title>
     <sub-title lang="es">Okinawa</sub-title>
     <desc lang="es">Sledge y los Marines de la primera división socorren a otros en combate contra los japoneses.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e6dc29c238530406e00b93e7d8454c6a?w=400" />
   </programme>
-  <programme start="20261220070013 +0000" stop="20261220074626 +0000" channel="entdrama">
+  <programme start="20261220070005 +0000" stop="20261220074618 +0000" channel="entdrama">
     <title lang="es">El Escudo</title>
     <sub-title lang="es">Episodio 3</sub-title>
     <desc lang="es">Vic captures Guardo and tries to coerce a confession to Lem's murder out of him. However, Shane, the real killer, begs Vic for leniency on Guardo's behalf. Meanwhile, Dutch and Gardocki bring down a gang of meth dealers.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/98802d9ae1faae39c025d5c89c59f5cf?w=400" />
   </programme>
-  <programme start="20261220074626 +0000" stop="20261220085045 +0000" channel="entdrama">
+  <programme start="20261220074618 +0000" stop="20261220085037 +0000" channel="entdrama">
     <title lang="es">Por mandato del cielo</title>
     <sub-title lang="es">Ríndete</sub-title>
     <desc lang="es">La investigación en curso lleva a Pyre y a Taba a un bosque desconocido.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/868ab5469aef8873e31323dffeb166cf?w=400" />
   </programme>
-  <programme start="20261220085045 +0000" stop="20261220113430 +0000" channel="entdrama">
+  <programme start="20261220085037 +0000" stop="20261220113440 +0000" channel="entdrama">
     <title lang="es">Batman: El caballero de la noche asciende</title>
     <desc lang="es">Ocho años después del reinado de anarquía del Joker, Batman, con la ayuda de la enigmática Gatúbela, se ve obligado a salir de su exilio para salvar a Ciudad Gótica del brutal terrorista guerrillero Bane.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fa8d92a556b5da4c510f639777ad2ece?w=400" />
   </programme>
-  <programme start="20261220113430 +0000" stop="20261220131617 +0000" channel="entdrama">
+  <programme start="20261220113440 +0000" stop="20261220131719 +0000" channel="entdrama">
     <title lang="es">El planeta de los simios: (R)evolución</title>
     <desc lang="es">Will Rodman es un joven científico que está investigando con monos para obtener un tratamiento contra el alzheimer, una enfermedad que afecta a su padre. Uno de esos primates, al que llaman César, experimenta una evolución en su inteligencia tan notable que el protagonista dec...</desc>
     <category lang="es">Suspense</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3345d7c7072e8749d0f33faf4c5b8be6?w=400" />
   </programme>
-  <programme start="20261220131617 +0000" stop="20261220153659 +0000" channel="entdrama">
+  <programme start="20261220131719 +0000" stop="20261220153703 +0000" channel="entdrama">
     <title lang="es">Kingsman: El círculo dorado</title>
     <desc lang="es">Tras la destrucción del cuartel general de los Kingsman y la toma de rehenes en el mundo, se descubre una organización de espionaje aliada en Estados Unidos. Estas dos organizaciones secretas de élite deben unirse para derrotar a un enemigo común.</desc>
     <category lang="es">Crimen</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/423452002f1954e4eafe586eeed3d717?w=400" />
   </programme>
-  <programme start="20261220153659 +0000" stop="20261220172048 +0000" channel="entdrama">
+  <programme start="20261220153703 +0000" stop="20261220172043 +0000" channel="entdrama">
     <title lang="es">¡Esto es guerra!</title>
     <desc lang="es">Los agentes de la CIA, FDR Foster y Tuck son inseparables mejores amigos y compañeros. En conjunto, su buena apariencia, habilidades secretas y de combate los clasifican en la élite de la CIA, pero su relación personal y profesional es puesta a prueba cuando conocen a Lauren....</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5046073106a9c01e267edd3e0b5e1c1d?w=400" />
   </programme>
-  <programme start="20261220172048 +0000" stop="20261220190609 +0000" channel="entdrama">
+  <programme start="20261220172043 +0000" stop="20261220190603 +0000" channel="entdrama">
     <title lang="es">Doc Hollywood</title>
     <desc lang="es">Un joven doctor de camino a Los Ángeles para forrarse como cirujano tiene un altercado en un pequeño pueblo y es obligado a ejercer como médico de familia hasta reparar su daño. Simpática comedia sobre el dilema de vivir en un tranquilo pueblecito donde la gente es feliz o hac...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0c88abb7cb9aabbea1a0a706498e8388?w=400" />
   </programme>
-  <programme start="20261220190609 +0000" stop="20261220211809 +0000" channel="entdrama">
+  <programme start="20261220190603 +0000" stop="20261220211755 +0000" channel="entdrama">
     <title lang="es">Entre Navajas y Secretos</title>
     <desc lang="es">Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras int...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ae4ffc1034205ee11acd7ca1b8a3721a?w=400" />
   </programme>
-  <programme start="20261220211809 +0000" stop="20261220234911 +0000" channel="entdrama">
+  <programme start="20261220211755 +0000" stop="20261220234905 +0000" channel="entdrama">
     <title lang="es">Batman: El caballero de la noche</title>
     <desc lang="es">Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/21c0c35622e19cdbb2bf4a73c363c38f?w=400" />
   </programme>
-  <programme start="20261220234911 +0000" stop="20261221014211 +0000" channel="entdrama">
+  <programme start="20261220234905 +0000" stop="20261221014227 +0000" channel="entdrama">
     <title lang="es">Terremoto: La Falla De San Andrés</title>
     <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud 9 en California. Ante tal catástrofe, el piloto de helicóptero de búsqueda y rescate Ray y su ex esposa Emma viajan juntos desde Los Ángeles hasta San Francisco par...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bcbc26699e68bb29e1de2de813493309?w=400" />
   </programme>
-  <programme start="20261221014211 +0000" stop="20261221030148 +0000" channel="entdrama">
+  <programme start="20261221014227 +0000" stop="20261221030146 +0000" channel="entdrama">
     <title lang="es">Pocahontas</title>
     <desc lang="es">La historia viene gloriosamente a la vida en la historia épica de Disney sobre el amor y la aventura en el Nuevo Mundo. Pocahontas es una mujer nativa americana cuyo padre ha arreglado para que ella se case con el mejor guerrero de su pueblo. Pero una visión le dice que el cam...</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e8fd76eda77e3e457f31cc595b435cc1?w=400" />
   </programme>
-  <programme start="20261221030148 +0000" stop="20261221043642 +0000" channel="entdrama">
+  <programme start="20261221030146 +0000" stop="20261221035015 +0000" channel="entdrama">
+    <title lang="es">Breaking Bad</title>
+    <sub-title lang="es">Revólver calibre 38</sub-title>
+    <desc lang="es">Mientras Walt prepara su defensa contra Gus, Jesse hace frente a la presión renovando su amistad con Badger y Skinny Pete.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2e84d9ebdf698e9e2be8255a38a28348?w=400" />
+  </programme>
+  <programme start="20261221035015 +0000" stop="20261221043642 +0000" channel="entdrama">
     <title lang="es">Breaking Bad</title>
     <sub-title lang="es">Casa abierta</sub-title>
     <desc lang="es">Mientras Walt se preocupa acerca de la intromisión de Gus y la salud mental de Jesse, cada vez más frágil, Skyler aumenta la presión para obtener lo que quiere.</desc>
@@ -3672,12 +3625,6 @@
     <desc lang="es">En una alegre urbanización con cuidados jardines rodeados por verjas de madera pintadas de blanco y llenos de rosales, sobresale una casa negra con el césped amarillento. Los vecinos ignoran que debajo de la vivienda hay un enorme escondite secreto. Allí está Gru, rodeado por...</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/436a6854a4725bef73c982a61d4bed07?w=400" />
-  </programme>
-  <programme start="20261218030210 +0000" stop="20261218043357 +0000" channel="entclassic">
-    <title lang="es">Comando</title>
-    <desc lang="es">John Matrix es un ex-coronel de una unidad de Fuerzas Especiales del Ejército de los Estados Unidos y padre soltero, que se ha retirado a vivir en una cabaña en la montaña junto a su hija Jenny. Sin saberlo él, sus ex-compañeros en el ejército están siendo asesinados uno a uno...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2165b7ddce48d5cbf6df32af07eb8b9c?w=400" />
   </programme>
   <programme start="20261218043357 +0000" stop="20261218071304 +0000" channel="entclassic">
     <title lang="es">Ojos bien cerrados</title>
@@ -4377,12 +4324,6 @@
     <desc lang="es">Betsy es una maestra de escuela decidida a casarse con Jack, un investigador privado, cuya situación económica es bastante precaria. Durante un viaje a Las Vegas, un excéntrico millonario se encapricha de ella y le hace a la pareja una tentadora oferta.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b714a19b6ec40da7b857cb2b969230c8?w=400" />
-  </programme>
-  <programme start="20261218030426 +0000" stop="20261218050521 +0000" channel="entlife">
-    <title lang="es">Guasón</title>
-    <desc lang="es">Arthur Fleck es un hombre ignorado por la sociedad, cuya motivación en la vida es hacer reír. Pero una serie de trágicos acontecimientos le llevarán a ver el mundo de otra forma.</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d384668805f89e99f1907fac2c2bc8c8?w=400" />
   </programme>
   <programme start="20261218050521 +0000" stop="20261218070202 +0000" channel="entlife">
     <title lang="es">Cuerpos Ardientes</title>
@@ -5422,13 +5363,7 @@
     <category lang="es">Fantasía</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/afecb90e7a2c73d2b193b1518e4528d7?w=400" />
   </programme>
-  <programme start="20261218025943 +0000" stop="20261218043359 +0000" channel="entcomedy">
-    <title lang="es">Te amare hasta que te mate</title>
-    <desc lang="es">Joey Boca (Kevin Kline) owns a pizza parlor, and is married to Rosalie (Tracey Ullman). He's also a serial womanizer. Rosalie goes to extremes when she finds he has been cheating.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3b6bcdcb0552a85071372e30f4bbecf0?w=400" />
-  </programme>
-  <programme start="20261218043359 +0000" stop="20261218061816 +0000" channel="entcomedy">
+  <programme start="20261218043813 +0000" stop="20261218061816 +0000" channel="entcomedy">
     <title lang="es">Después de Hora</title>
     <desc lang="es">Al finalizar su jornada laboral, un solitario empleado de una compañía de informática (Griffin Dunne) se ve envuelto en una serie de extrañas circunstancias que le llevan a uno de los peores barrios de Nueva York. Allí, vivirá una interminable y alocada noche…</desc>
     <category lang="es">Comedia</category>
@@ -6244,37 +6179,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/01b3facc51b2c9bd1a99dd00e4fc2e10?w=400" />
   </programme>
-  <programme start="20261218032435 +0000" stop="20261218041349 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218041349 +0000" stop="20261218053651 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218053651 +0000" stop="20261218064733 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218064733 +0000" stop="20261218080003 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218080003 +0000" stop="20261218100041 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218100041 +0000" stop="20261218110609 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261218110609 +0000" stop="20261218120930 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261218114309 +0000" stop="20261218120930 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
     <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
     <category lang="es">Deportes</category>
