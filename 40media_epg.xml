@@ -39,25 +39,7 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261219044955 +0000" stop="20261219063927 +0000" channel="entchannel">
-    <title lang="es">Miseria</title>
-    <desc lang="es">El novelista Paul Sheldon choca su auto en una carretera nevada de Colorado. Annie Wilkes, el "fanático número uno" de la heroína Misery Chastaine, lo encuentra. Annie también es algo inestable, y Paul se encuentra lisiado, drogado y a su merced.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/349bffa4d82792ef209f6b5c0b1c708c?w=400" />
-  </programme>
-  <programme start="20261219063927 +0000" stop="20261219082555 +0000" channel="entchannel">
-    <title lang="es">Terminator 3: La rebelión de las máquinas</title>
-    <desc lang="es">Ha pasado una década desde que John Connor -Nick Stahl- salvara a la humanidad de la destrucción. En la actualidad John tiene 25 años y vive en la clandestinidad: no hay ninguna prueba documental de su existencia. Así evita ser rastreado por Skynet -la sofisticada corporación...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0e3514fa8e0421f57111ac5f5d8f96e3?w=400" />
-  </programme>
-  <programme start="20261219082555 +0000" stop="20261219100358 +0000" channel="entchannel">
-    <title lang="es">MaXXXine</title>
-    <desc lang="es">En los años 80 en Hollywood, la estrella de cine para adultos y aspirante a actriz Maxine Minx finalmente obtiene su gran oportunidad. Pero cuando un misterioso asesino acecha a las estrellas de Hollywood, un rastro de sangre amenaza con revelar su siniestro pasado.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/30c2001cf15588d40cb66edb962e4e3c?w=400" />
-  </programme>
-  <programme start="20261219100358 +0000" stop="20261219115852 +0000" channel="entchannel">
+  <programme start="20261219100112 +0000" stop="20261219115852 +0000" channel="entchannel">
     <title lang="es">La Llegada</title>
     <desc lang="es">Cuando naves extraterrestres comienzan a llegar a la Tierra, los altos mandos militares piden ayuda a una experta lingüista (Amy Adams) para intentar averiguar si los alienígenas vienen en son de paz o suponen una amenaza. Poco a poco la mujer intentará aprender a comunicarse...</desc>
     <category lang="es">Drama</category>
@@ -672,24 +654,6 @@
     <desc lang="es">ENT Channel: Maratón de Navidad</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a5c214e42316e6dfce3b07ec54895697?w=400" />
-  </programme>
-  <programme start="20261219025945 +0000" stop="20261219045135 +0000" channel="entfamily">
-    <title lang="es">Los Descendientes</title>
-    <desc lang="es">Un reino idílico actual donde el benévolo hijo adolescente del Rey Adán y la Reina Belle ofrece una oportunidad de redención para los vástagos problemáticos de los villanos clásicos de Disney: Cruella De Vil (Carlos), Maléfica (Mal), la Reina Malvada (Evvie) y Jafar (Jay).</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92df1e451163d3c65763a14c60167d9b?w=400" />
-  </programme>
-  <programme start="20261219045135 +0000" stop="20261219070920 +0000" channel="entfamily">
-    <title lang="es">Avengers: Los Vengadores</title>
-    <desc lang="es">ENT Family: Avengers Day (Sábado 19)</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/914d24abc8a46e7939990412d6311642?w=400" />
-  </programme>
-  <programme start="20261219070920 +0000" stop="20261219092046 +0000" channel="entfamily">
-    <title lang="es">Avengers 2: Era de Ultrón</title>
-    <desc lang="es">ENT Family: Avengers Day (Sábado 19)</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6e7143b684537b8b6e3fbd53e6878d5f?w=400" />
   </programme>
   <programme start="20261219092046 +0000" stop="20261219113836 +0000" channel="entfamily">
     <title lang="es">Avengers: Infinity War</title>
@@ -2535,24 +2499,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261219025946 +0000" stop="20261219051501 +0000" channel="entmovies">
-    <title lang="es">Diamante de Sangre</title>
-    <desc lang="es">Un pescador, un contrabandista y un sindicato de empresarios coinciden en la posesión de un diamante de valor incalculable.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3bf70f70a65f66bc13437c0eead00e78?w=400" />
-  </programme>
-  <programme start="20261219051501 +0000" stop="20261219065548 +0000" channel="entmovies">
-    <title lang="es">Mad Max: Salvajes de Autopista</title>
-    <desc lang="es">En un futuro posnuclear, Max Rockatansky, un policía encargado de la vigilancia de una autopista, tendrá que vérselas con unos criminales que actúan como vándalos, sembrando el pánico por las carreteras. Cuando, durante una persecución, Max acaba con Nightrider, el líder del v...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/926e9c947c037e53d7c5381f16b8e31e?w=400" />
-  </programme>
-  <programme start="20261219065548 +0000" stop="20261219090101 +0000" channel="entmovies">
-    <title lang="es">El Escuadrón Suicida</title>
-    <desc lang="es">Los supervillanos Harley Quinn, Bloodsport, Peacemaker y una colección de convictos desquiciados de la prisión de Belle Reve se unen a la super-secreta y super-oscura Fuerza Especial X mientras son arrojados a la remota isla de Corto Maltese, infestada de enemigos.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cc256bc3f358bab351656a7beab4e8df?w=400" />
-  </programme>
   <programme start="20261219090101 +0000" stop="20261219110254 +0000" channel="entmovies">
     <title lang="es">El Reportero 2: Al Diablo con las Noticias</title>
     <desc lang="es">Con los años 70 detrás de él, Ron Burgundy, el periodista mejor calificado de San Diego, regresa para tomar por primera vez el primer canal de noticias de 24 horas de Nueva York.</desc>
@@ -3008,34 +2954,6 @@
     <desc lang="es">Everest Ulyssess McGill (Clooney), un delincuente de poca monta, es detenido y condenado a trabajos forzados en el estado de Mississippi. Sus dificultades para adaptarse a la estricta disciplina de la prisión lo llevan a elaborar un plan de fuga.</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e29639a164a70c573210ab8c1035dfc1?w=400" />
-  </programme>
-  <programme start="20261219044948 +0000" stop="20261219060147 +0000" channel="entdrama">
-    <title lang="es">Call of the Night</title>
-    <sub-title lang="es">7.ª noche: Descendencia</sub-title>
-    <desc lang="es">Ko se refugia de un aguacero y conoce a una chica con un pasatiempo inquietante y un plan escalofriante.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5707c62b5294ad29461e669107c9e1bb?w=400" />
-  </programme>
-  <programme start="20261219060147 +0000" stop="20261219063238 +0000" channel="entdrama">
-    <title lang="es">Barry</title>
-    <sub-title lang="es">Episodio 6</sub-title>
-    <desc lang="es">Barry tries to fly solo at a remote airstrip, but Taylor still wants in; Vacha looks to exact revenge on the man who killed his brother, despite Pazar's hands-off orders; Moss tries to end her association with Gene, but finds hers...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d2c5f48110f5f74c1ebbca3bd2b7c93?w=400" />
-  </programme>
-  <programme start="20261219063238 +0000" stop="20261219073043 +0000" channel="entdrama">
-    <title lang="es">American Crime Story</title>
-    <sub-title lang="es">Episodio 8</sub-title>
-    <desc lang="es">The jury become tired and restless as the case continues, meanwhile the defence juggle with the idea of putting OJ on the stands</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/caf7cb8d002982f40b2d6b6e4c61c9fb?w=400" />
-  </programme>
-  <programme start="20261219073043 +0000" stop="20261219083022 +0000" channel="entdrama">
-    <title lang="es">Goliat: Poder y debilidad</title>
-    <sub-title lang="es">Episodio 8</sub-title>
-    <desc lang="es">The trial concludes as former partners and old friends have their final showdown in court.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bcd85a87082c5867f1e45a90d6c44991?w=400" />
   </programme>
   <programme start="20261219083022 +0000" stop="20261219102916 +0000" channel="entdrama">
     <title lang="es">Insomnia</title>
@@ -3641,18 +3559,6 @@
     <desc lang="es">Cuando un tímido novio practica sus votos matrimoniales en presencia inadvertida de una joven fallecida, ella se levanta de la tumba asumiendo que se ha casado con ella.</desc>
     <category lang="es">Romance</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/24d34e73ae6633a4e11514fa34857f10?w=400" />
-  </programme>
-  <programme start="20261219044440 +0000" stop="20261219065601 +0000" channel="entclassic">
-    <title lang="es">La raíz del miedo</title>
-    <desc lang="es">Martin Vail, un ambicioso abogado de Chicago, es capaz de aceptar cualquier caso con tal de salir en la prensa. Un día decide ocuparse de uno que parece imposible de ganar: la defensa de Aaron, un joven que es acusado del asesinato del arzobispo de Chicago, tras ser detenido m...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/77725a3ecddaac8630ffc47b8a6820a0?w=400" />
-  </programme>
-  <programme start="20261219065601 +0000" stop="20261219085955 +0000" channel="entclassic">
-    <title lang="es">Buenos días, Vietnam</title>
-    <desc lang="es">Durante la Guerra de Vietnam, Adrian Cronauer, un disc-jockey de la Fuerza Aérea de los Estados Unidos, llega a Saigón para entretener a los soldados desplegados en Vietnam. Al principio todo es diversión, pero poco a poco los jefes se darán cuenta de que sus comentarios acerc...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/199ec8d5ba4f746e99dd475e0d236045?w=400" />
   </programme>
   <programme start="20261219085955 +0000" stop="20261219102949 +0000" channel="entclassic">
     <title lang="es">Aladdin</title>
@@ -4347,18 +4253,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ebfb0c0dfa5d1380d227ec05e20abace?w=400" />
   </programme>
-  <programme start="20261219044249 +0000" stop="20261219063324 +0000" channel="entlife">
-    <title lang="es">No hables con extraños</title>
-    <desc lang="es">Cuando una familia estadounidense es invitada a pasar el fin de semana en la idílica finca de una familia británica con la que hicieron amistad durante las vacaciones, lo que comienza como unas vacaciones de ensueño pronto se convierte en una pesadilla psicológica.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/33c21bd02c01142fa70936d9886ee84a?w=400" />
-  </programme>
-  <programme start="20261219063324 +0000" stop="20261219085956 +0000" channel="entlife">
-    <title lang="es">Tráfico</title>
-    <desc lang="es">El juez Robert Wakefield es nombrado por el Presidente de los Estados Unidos supervisor de los grupos de lucha contra la droga y de su coordinación con las autoridades mexicanas. Sin embargo, su satisfacción inicial por su prestigioso cargo se esfumará cuando descubra que su h...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/730c3b1672c0b1cda3cbdff3f8cc4baf?w=400" />
-  </programme>
   <programme start="20261219085956 +0000" stop="20261219110203 +0000" channel="entlife">
     <title lang="es">Downton Abbey: La película</title>
     <desc lang="es">1927. La familia Crawley y su carismática servidumbre se preparan para el momento más crucial de sus vidas. Una visita del rey y la reina de Inglaterra desatará una situación de escándalo, romance e intriga que pondrá en peligro el futuro de Downton. Continuación de la aclamad...</desc>
@@ -4940,18 +4834,6 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/05a166b711985d6163c5770dc308a610?w=400" />
   </programme>
-  <programme start="20261219035959 +0000" stop="20261219061336 +0000" channel="entextreme">
-    <title lang="es">It (Eso)</title>
-    <desc lang="es">En el verano de 1989, un grupo de niños maltratados se unieron para destruir a un monstruo cambia-formas, que se disfraza de payaso y se aprovecha de los niños de Derry, su pequeño pueblo de Maine.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6a529b3a802ecaebc1f3653e95c0512d?w=400" />
-  </programme>
-  <programme start="20261219061336 +0000" stop="20261219085959 +0000" channel="entextreme">
-    <title lang="es">Intriga</title>
-    <desc lang="es">Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6e0d35614d3e4fb22c7c4c4da108ff08?w=400" />
-  </programme>
   <programme start="20261219085959 +0000" stop="20261219105853 +0000" channel="entextreme">
     <title lang="es">Capitán América: El Primer Vengador</title>
     <desc lang="es">Steve Rogers, un soldado militar rechazado, se transforma en el Capitán América después de tomar una dosis de un «suero de Súper-Soldado». Pero ser el Capitán América tiene un precio cuando intenta acabar con un belicista y una organización terrorista.</desc>
@@ -5419,18 +5301,6 @@
     <desc lang="es">Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cfc4a54b020dea6a47af90e474c7b583?w=400" />
-  </programme>
-  <programme start="20261219044833 +0000" stop="20261219064419 +0000" channel="entcomedy">
-    <title lang="es">Comando Especial 2</title>
-    <desc lang="es">Después de pasar por la escuela secundaria (dos veces), se esperan grandes cambios para los oficiales Schmidt y Jenko cuando se infiltran en una universidad local. Pero cuando Jenko se encuentra con un espíritu afín en el equipo de fútbol, ​​y Schmidt se infiltra en la escena...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5247666afefb0e3ea7a9fdd8add17891?w=400" />
-  </programme>
-  <programme start="20261219064419 +0000" stop="20261219085859 +0000" channel="entcomedy">
-    <title lang="es">No miren arriba</title>
-    <desc lang="es">Dos astrónomos realizan una gira mediática para advertirle a la humanidad de un cometa mortal que está en rumbo de colisión con la Tierra. La respuesta del mundo: ¿Y?</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/404a8863f4f3403908a6f5bdb414ed07?w=400" />
   </programme>
   <programme start="20261219085859 +0000" stop="20261219103319 +0000" channel="entcomedy">
     <title lang="es">Las Brujas</title>
@@ -6224,27 +6094,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/65b099cd9c20855d3b30c42ea80ccaa6?w=400" />
   </programme>
-  <programme start="20261219111629 +0000" stop="20261219121950 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261219121950 +0000" stop="20261219132100 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261219132100 +0000" stop="20261219142258 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261219142258 +0000" stop="20261219152745 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261219152745 +0000" stop="20261219162919 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261219161705 +0000" stop="20261219162919 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
     <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
     <category lang="es">Deportes</category>
@@ -6314,7 +6164,57 @@
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261220082043 +0000" stop="20261220102101 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261220082043 +0000" stop="20261220102121 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220102121 +0000" stop="20261220112649 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220112649 +0000" stop="20261220123010 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220123010 +0000" stop="20261220133120 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220133120 +0000" stop="20261220143318 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220143318 +0000" stop="20261220153805 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220153805 +0000" stop="20261220163939 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220163939 +0000" stop="20261220180241 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220180241 +0000" stop="20261220191323 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220191323 +0000" stop="20261220202553 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261220202553 +0000" stop="20261220222611 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
