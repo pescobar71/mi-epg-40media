@@ -39,40 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261222030008 +0000" stop="20261222031122 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El viaje increíble</sub-title>
-    <desc lang="es">En este aclamado y galardonado episodio de "Smiling Friends", una rana que habla y camina cambiará tu vida y recalibrará tu cerebro.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f13c18d9f80bb5a49a52eb7278111fab?w=400" />
-  </programme>
-  <programme start="20261222031122 +0000" stop="20261222033007 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Hombre Topo</sub-title>
-    <desc lang="es">Al parecer, hay un personaje llamado "Hombre Topo" o algo así... Bueeeeeno, está bien. Allan y Glep se unen para emprender su propia aventura.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/072083cb81d550ac68ecde3b3484d6a4?w=400" />
-  </programme>
-  <programme start="20261222033007 +0000" stop="20261222040138 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">El misterio de la mansión Mildenhall</sub-title>
-    <desc lang="es">Kinger y Pomni exploran una mansión embrujada en la que viven una aventura llena de monstruos, fantasmas y sesiones de terapia.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d1c551861a1961e178e2947963e0a38c?w=400" />
-  </programme>
-  <programme start="20261222040138 +0000" stop="20261222044959 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">T. S. T.</sub-title>
-    <desc lang="es">Jesse se cuestiona volver al negocio de las drogas ya que una organización de narcotraficantes espera con ansias vengar la muerte de uno de sus miembros.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8e622815651396edc579831314ffb846?w=400" />
-  </programme>
-  <programme start="20261222044959 +0000" stop="20261222063952 +0000" channel="entchannel">
-    <title lang="es">La monja II</title>
-    <desc lang="es">1956 – Francia. Un sacerdote es asesinado. Un mal se está extendiendo. La hermana Irene una vez más se encuentra cara a cara con Valak, la monja demonio.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a64e9aef7864c53627062d28f232fb1c?w=400" />
-  </programme>
   <programme start="20261222063952 +0000" stop="20261222082000 +0000" channel="entchannel">
     <title lang="es">Los indestructibles</title>
     <desc lang="es">Barney Ross lidera una banda de mercenarios altamente capacitados, incluido el entusiasta de los cuchillos Lee Christmas, un experto en artes marciales, especialista en armas pesadas, demolicionista y un francotirador de cañón suelto. Cuando el misterioso Sr. Church encarga al...</desc>
@@ -726,18 +692,6 @@
     <desc lang="es">Bart escapa de una aburrida excursión con su clase y se mete en los estudios KrustyLu donde se graba el programa de Krusty. Krusty hace a Bart su ayudante.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/dd84e046d9fa0099b99cf6eaa56321e9?w=400" />
-  </programme>
-  <programme start="20261222025950 +0000" stop="20261222041457 +0000" channel="entfamily">
-    <title lang="es">La bella durmiente</title>
-    <desc lang="es">Tras ser desairada por la familia real, un hada malévola lanza una maldición sobre una princesa que solo un príncipe puede romper, junto con la ayuda de tres hadas buenas.</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d84c4bde91ae8e05c28dcf58d0543ab?w=400" />
-  </programme>
-  <programme start="20261222041457 +0000" stop="20261222060536 +0000" channel="entfamily">
-    <title lang="es">Mi pobre angelito 3</title>
-    <desc lang="es">Cuatro espías de alta tecnología industrial roban un microchip ultrasecreto y confiadamente lo ocultan en un coche de juguete de control remoto. Por causa de una confusión de equipajes en el aeropuerto, la anciana señora Hess recoge el juguete y se lo regala a su vecino de och...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/82a7e822ea15c3fbf0f9cc0981e140c6?w=400" />
   </programme>
   <programme start="20261222060536 +0000" stop="20261222074440 +0000" channel="entfamily">
     <title lang="es">Gato con Botas: El último deseo</title>
@@ -2626,18 +2580,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261222025801 +0000" stop="20261222045025 +0000" channel="entmovies">
-    <title lang="es">Birdman o (La inesperada virtud de la ignorancia)</title>
-    <desc lang="es">Después de hacerse famoso interpretando a un célebre superhéroe, un actor trata de darle un nuevo rumbo a su vida, recuperando a su familia y preparándose para el estreno de una obra teatral en Broadway.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/252a453f6bdd5e9f069256a7adcf938c?w=400" />
-  </programme>
-  <programme start="20261222045025 +0000" stop="20261222070447 +0000" channel="entmovies">
-    <title lang="es">Frontera caníbal (Bone Tomahawk)</title>
-    <desc lang="es">A la localidad de Bright Hope llega un forastero que rápidamente despierta las sospechas del sheriff, que termina por arrestarlo tras dispararle en la pierna. Samantha O'Dwyer se encarga de extraerle la bala en el calabozo. Pero esa noche un joven en un establo es asesinado y...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/672c96bf07b2c46dd0088b3186c00f11?w=400" />
-  </programme>
   <programme start="20261222070447 +0000" stop="20261222085926 +0000" channel="entmovies">
     <title lang="es">Los espíritus de la isla</title>
     <desc lang="es">Ambientada en una isla remota frente a la costa oeste de Irlanda, ‘Almas en pena de Inisherin’ cuenta la historia de dos amigos de toda la vida, Pádraic y Colm, quienes se encuentran en un callejón sin salida cuando Colm pone fin a su amistad de un modo abrupto. Un Pádraic ató...</desc>
@@ -3124,186 +3066,158 @@
     <category lang="es">Romance</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5f6384a998d8dc354f4df5dc7a93f3eb?w=400" />
   </programme>
-  <programme start="20261222030338 +0000" stop="20261222035334 +0000" channel="entdrama">
-    <title lang="es">Fargo</title>
-    <sub-title lang="es">Esperando a Dutch</sub-title>
-    <desc lang="es">En el estreno de la segunda temporada, un evento en un restaurante perturba a los ciudadanos de un pequeño pueblo de Minnesota.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cf752e59fff2951980ad57565a9c0475?w=400" />
-  </programme>
-  <programme start="20261222035334 +0000" stop="20261222050142 +0000" channel="entdrama">
-    <title lang="es">Fargo</title>
-    <sub-title lang="es">Antes de la ley</sub-title>
-    <desc lang="es">Los Gerhardt reciben una oferta inesperada, y dos asesinos intentan arreglar su desastre.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d1f6ff8d275b046dee95a030eafd1156?w=400" />
-  </programme>
-  <programme start="20261222050142 +0000" stop="20261222055600 +0000" channel="entdrama">
-    <title lang="es">Reacher</title>
-    <sub-title lang="es">Bienvenidos a Margrave</sub-title>
-    <desc lang="es">Reacher es injustamente acusado de homicidio mientras visitaba el pequeño pueblo de Margrave, Gerogia.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/22037ff4a3e9e5ec02bcd59b934932bb?w=400" />
-  </programme>
-  <programme start="20261222055600 +0000" stop="20261222062431 +0000" channel="entdrama">
-    <title lang="es">After Life: Más allá de mi mujer</title>
-    <sub-title lang="es">Episodio 5</sub-title>
-    <desc lang="es">Se alza el telón para el espectáculo del teatro comunitario, y todo sale tan bien como se podía esperar. Tony recibe noticias devastadoras.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7b22287cd1f3ec45b9c503ce91a382c6?w=400" />
-  </programme>
-  <programme start="20261222062431 +0000" stop="20261222070710 +0000" channel="entdrama">
-    <title lang="es">Justified: La ley de Raylan</title>
-    <sub-title lang="es">Episodio 9</sub-title>
-    <desc lang="es">Suspendido en espera de la investigación de sus disparos, Raylan se ofrece como voluntario para ayudar cuando su ex esposa dice que los negocios turbios de bienes raíces de su esposo la han puesto en peligro.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a755c891f8f9d6ecea5af3512c638e35?w=400" />
-  </programme>
-  <programme start="20261222070710 +0000" stop="20261222074936 +0000" channel="entdrama">
+  <programme start="20261222070725 +0000" stop="20261222074951 +0000" channel="entdrama">
     <title lang="es">Maniac</title>
     <sub-title lang="es">Un mal día</sub-title>
     <desc lang="es">Muramoto detecta irregularidades en los datos de Annie y Owen. Cuando le pregunta a Owen, este recuerda la peor noche de su vida: la fiesta de compromiso de su hermano.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ba0759846fd8ba629462f1057a7f6968?w=400" />
   </programme>
-  <programme start="20261222074936 +0000" stop="20261222094113 +0000" channel="entdrama">
+  <programme start="20261222074951 +0000" stop="20261222094058 +0000" channel="entdrama">
     <title lang="es">Splash</title>
     <desc lang="es">Allen Bauer es un neoyorquino que se salvó de morir ahogado cuando era un niño gracias a una joven sirena. 20 años después vuelve al mismo lugar y de nuevo cae al mar para ser rescatado otra vez por la misma sirena. Confuso sobre lo sucedido, Allen vuelve a Nueva York, pero la...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a292990b5c16653ed55602e928e46f4c?w=400" />
   </programme>
-  <programme start="20261222094113 +0000" stop="20261222111800 +0000" channel="entdrama">
+  <programme start="20261222094058 +0000" stop="20261222111808 +0000" channel="entdrama">
     <title lang="es">Somnia: Antes de despertar</title>
     <desc lang="es">Jessie y Mark deciden adoptar a Cody, un niño a quien le aterroriza dormir. Inicialmente creen que el origen de dicha fobia está en el traumático pasado del chico. Pero pronto se dan cuenta de la verdad: los sueños de Cody se proyectan en la realidad, y muchas veces lo que se...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3d00533226895d32d9ff841579b219f6?w=400" />
   </programme>
-  <programme start="20261222111800 +0000" stop="20261222132857 +0000" channel="entdrama">
+  <programme start="20261222111808 +0000" stop="20261222132856 +0000" channel="entdrama">
     <title lang="es">El fugitivo</title>
     <desc lang="es">Condenado injustamente al asesinato de su esposa y sentenciado a muerte, Richard Kimble escapa de la justicia en un intento por encontrar al verdadero asesino y limpiar su nombre.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ed61c4a4d96ce08995832af319d97b25?w=400" />
   </programme>
-  <programme start="20261222132857 +0000" stop="20261222171640 +0000" channel="entdrama">
+  <programme start="20261222132856 +0000" stop="20261222171629 +0000" channel="entdrama">
     <title lang="es">Ben-Hur</title>
     <desc lang="es">Judah Ben-Hur, un príncipe judío, es traicionado por su amigo de la infancia, Messala, y condenado a la esclavitud. Después de años de sufrimiento, Ben-Hur se convierte en un héroe y busca venganza en una carrera de cuadrigas épica que cambiará su destino para siempre.</desc>
     <category lang="es">Historia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/37a5b21e716dd549715c01c57f45dc04?w=400" />
   </programme>
-  <programme start="20261222171640 +0000" stop="20261222185927 +0000" channel="entdrama">
+  <programme start="20261222171629 +0000" stop="20261222185829 +0000" channel="entdrama">
     <title lang="es">El gran pequeño</title>
     <desc lang="es">Años 40. En un pequeño pueblo de EEUU vive un niño de 7 años que padece problemas de desarrollo. Cuando su padre, casi su único amigo, se marcha al frente a combatir en la Segunda Guerra Mundial, el chico tendrá que enfrentarse no sólo a la crueldad de sus compañeros de clase,...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9ed8649807b1b7e7e01f5b5b21fce20d?w=400" />
   </programme>
-  <programme start="20261222185927 +0000" stop="20261222204715 +0000" channel="entdrama">
+  <programme start="20261222185829 +0000" stop="20261222204645 +0000" channel="entdrama">
     <title lang="es">Cantando bajo la lluvia</title>
     <desc lang="es">Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere fil...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/00c5664c8b2de4f55ce514a2b0dee9e8?w=400" />
   </programme>
-  <programme start="20261222204715 +0000" stop="20261222231855 +0000" channel="entdrama">
+  <programme start="20261222204645 +0000" stop="20261222231801 +0000" channel="entdrama">
     <title lang="es">Misión Rescate</title>
     <desc lang="es">Durante una misión a Marte de la nave tripulada Ares III, una fuerte tormenta se desata dando por desaparecido y muerto al astronauta Mark Watney (Matt Damon), sus compañeros toman la decisión de irse pero él ha sobrevivido. Está solo y sin apenas recursos en el planeta. Con m...</desc>
     <category lang="es">Ciencia ficción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4f11fa0504678cfdb3be46d1b6054fe4?w=400" />
   </programme>
-  <programme start="20261222231855 +0000" stop="20261223005523 +0000" channel="entdrama">
+  <programme start="20261222231801 +0000" stop="20261223005440 +0000" channel="entdrama">
     <title lang="es">Elementos</title>
     <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3eff7a4106b8dcf0295d31de827d0f64?w=400" />
   </programme>
-  <programme start="20261223005523 +0000" stop="20261223030018 +0000" channel="entdrama">
+  <programme start="20261223005440 +0000" stop="20261223030053 +0000" channel="entdrama">
     <title lang="es">El Gran Pez</title>
     <desc lang="es">William Bloom (Billy Crudup) no tiene muy buena relación con su padre (Albert Finney), pero tras enterarse de que padece una enfermedad terminal, regresa a su hogar para estar a su lado en sus últimos momentos. Una vez más, William se verá obligado a escucharlo mientras cuenta...</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/13db1c4ef5c4ab37de17a7416d5d8972?w=400" />
   </programme>
-  <programme start="20261223030018 +0000" stop="20261223043137 +0000" channel="entdrama">
+  <programme start="20261223030053 +0000" stop="20261223043139 +0000" channel="entdrama">
     <title lang="es">Sherlock</title>
     <sub-title lang="es">Las seis Thatchers</sub-title>
     <desc lang="es">Un misterioso caso en particular abruma a la Scotland Yard, pero Sherlock esta mas interesado en un aparente detalle trivial. ¿Porque alguien esta destruyendo las imágenes del anterior Primer Ministro Margaret Tatcher? ¿Es un lunático suelto? o hay un propósito mas oscuro en e...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/889dab883df60a999b150fb626ea7ddd?w=400" />
   </programme>
-  <programme start="20261223043137 +0000" stop="20261223054508 +0000" channel="entdrama">
+  <programme start="20261223043139 +0000" stop="20261223054501 +0000" channel="entdrama">
     <title lang="es">Mr. Robot</title>
     <sub-title lang="es">1MITAC1ÓN</sub-title>
     <desc lang="es">El hackeo a El Mal corp. es amenazado cuando llega un misterioso hombre del pasado de Elliot.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c847a56276f01de5d5e6761b3745770a?w=400" />
   </programme>
-  <programme start="20261223054508 +0000" stop="20261223064505 +0000" channel="entdrama">
+  <programme start="20261223054501 +0000" stop="20261223064500 +0000" channel="entdrama">
     <title lang="es">Tabú</title>
     <sub-title lang="es">Episodio 2</sub-title>
     <desc lang="es">Delaney compra un barco y forma un equipo. Una inesperada visita asiste a la lectura del testamento de Horace. Fuerzas poderosas consideran llevar a cabo un asesinato.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/499eebcc22ab91329bc47dd0a6a04761?w=400" />
   </programme>
-  <programme start="20261223064505 +0000" stop="20261223074657 +0000" channel="entdrama">
+  <programme start="20261223064500 +0000" stop="20261223074652 +0000" channel="entdrama">
     <title lang="es">El hombre en el castillo</title>
     <sub-title lang="es">Episodio 7</sub-title>
     <desc lang="es">As Juliana worms closer to the Smiths, she discovers a dangerous secret. Childan and Ed get themselves in a sticky situation as they try to settle the Yakuza debt. On a Resistance mission, Frank uncovers a Japanese plan that could...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/80a5ea53c6bd7d40461a1abb93e84efa?w=400" />
   </programme>
-  <programme start="20261223074657 +0000" stop="20261223084815 +0000" channel="entdrama">
+  <programme start="20261223074652 +0000" stop="20261223084811 +0000" channel="entdrama">
     <title lang="es">Masters of the Air</title>
     <sub-title lang="es">Sexta parte</sub-title>
     <desc lang="es">Rosie y su tripulación son enviados a una casa de campo. Crosby conoce a una oficial británica intrigante en Oxford. Egan se enfrenta a la naturaleza malvada de los nazis.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f6dae8700738f530bc06b6b13a96b99d?w=400" />
   </programme>
-  <programme start="20261223084815 +0000" stop="20261223110555 +0000" channel="entdrama">
+  <programme start="20261223084811 +0000" stop="20261223110550 +0000" channel="entdrama">
     <title lang="es">Sensatez y sentimientos</title>
     <desc lang="es">La señora Dashwood, Elinor, Marianne y Margaret, son tres hermanas del segundo matrimonio del señor Dashwood. Cuando este muere, deja toda la herencia al hijo de su primer matrimonio. Las Dashwood, se quedan un corto tiempo en la que era su casa, donde conocen a Edward Ferrars...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c9a3a1017193e2b3018cc4553985459?w=400" />
   </programme>
-  <programme start="20261223110555 +0000" stop="20261223132405 +0000" channel="entdrama">
+  <programme start="20261223110550 +0000" stop="20261223132400 +0000" channel="entdrama">
     <title lang="es">Un mundo perfecto</title>
     <desc lang="es">Un niño secuestrado entabla amistad con su captor: un convicto fugitivo que huye de la ley, perseguido por un honorable mariscal de EE.UU.</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/05186b77bca6d39c7a497750055fe61b?w=400" />
   </programme>
-  <programme start="20261223132405 +0000" stop="20261223150649 +0000" channel="entdrama">
+  <programme start="20261223132400 +0000" stop="20261223150644 +0000" channel="entdrama">
     <title lang="es">Eternamente Joven</title>
     <desc lang="es">Año 1939. Daniel McCormick, piloto de pruebas, es un hombre al que todo le va bien en la vida. Todo cambia una mañana en la que su novia, Helen, tiene un desgraciado accidente. Desolado, se ofrece voluntario para un experimento secreto: El cuerpo de Daniel queda congelado en u...</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f75b70ed6318a8477e07fe24aae23bf3?w=400" />
   </programme>
-  <programme start="20261223150649 +0000" stop="20261223185209 +0000" channel="entdrama">
+  <programme start="20261223150644 +0000" stop="20261223185204 +0000" channel="entdrama">
     <title lang="es">Lo que el viento se llevó</title>
     <desc lang="es">Georgia, 1861. En la elegante mansión sureña de Tara, vive Scarlett O'Hara, la joven más bella, caprichosa y egoísta de la región. Ella suspira por el amor de Ashley, pero él está prometido con su prima, la dulce y bondadosa Melanie. En la última fiesta antes del estallido de...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/10393f75c3a64742ceed5d661714676d?w=400" />
   </programme>
-  <programme start="20261223185209 +0000" stop="20261223203823 +0000" channel="entdrama">
+  <programme start="20261223185204 +0000" stop="20261223203818 +0000" channel="entdrama">
     <title lang="es">Sintonía de amor</title>
     <desc lang="es">El hijo de un hombre viudo decide enviar una carta a un programa de radio, en la que solicita una esposa para su padre y una nueva madre para él.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d2dbfbdf37239e0de3287405de66dc8c?w=400" />
   </programme>
-  <programme start="20261223203823 +0000" stop="20261223224135 +0000" channel="entdrama">
+  <programme start="20261223203818 +0000" stop="20261223224130 +0000" channel="entdrama">
     <title lang="es">Diario de una pasión</title>
     <desc lang="es">En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes...</desc>
     <category lang="es">Romance</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/18437f2e59b3ee9429a71499de795b5e?w=400" />
   </programme>
-  <programme start="20261223224135 +0000" stop="20261224010911 +0000" channel="entdrama">
+  <programme start="20261223224130 +0000" stop="20261224010906 +0000" channel="entdrama">
     <title lang="es">Lincoln</title>
     <desc lang="es">En 1865, mientras la Guerra Civil Americana se acerca a su fin, el presidente Abraham Lincoln propone una enmienda que prohíba la esclavitud en los Estados Unidos. Sin embargo esto plantea un gran dilema: si la paz llega antes de que se apruebe la enmienda, el Sur tendrá poder...</desc>
     <category lang="es">Historia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3f56c7a93b111fecdb12262facb8f2ff?w=400" />
   </programme>
-  <programme start="20261224010911 +0000" stop="20261224030041 +0000" channel="entdrama">
+  <programme start="20261224010906 +0000" stop="20261224030036 +0000" channel="entdrama">
     <title lang="es">Top Gun: Pasión y gloria</title>
     <desc lang="es">La Marina de los Estados Unidos ha creado una escuela de élite para pilotos con el fin de sacar una promoción de expertos en técnicas de combate. En la academia, más conocida como Top Gun, a los mejores se les entrena para ser intrépidos y fríos al mismo tiempo, capaces de no...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9dc70e05035110f7307908bceeb5db6e?w=400" />
   </programme>
-  <programme start="20261224030041 +0000" stop="20261224060157 +0000" channel="entdrama">
+  <programme start="20261224030036 +0000" stop="20261224035927 +0000" channel="entdrama">
+    <title lang="es">Los Vigilantes</title>
+    <sub-title lang="es">Episodio 7</sub-title>
+    <desc lang="es">An unexpected call puts Templeton back in the spotlight--and gets McNulty more attention than he expected. Bunk bucks at Landsman when ordered to help with the force's most recent red ball.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/515d2bbea28bc0d83cf983d8b93620a0?w=400" />
+  </programme>
+  <programme start="20261224035927 +0000" stop="20261224060157 +0000" channel="entdrama">
     <title lang="es">Los Vigilantes</title>
     <sub-title lang="es">Episodio 8</sub-title>
     <desc lang="es">Baltimore's renewed police commitment brings fresh recruits to Daniels and McNulty, starting with Carver. Facing a new political challenge, Carcetti is forced to make dangerous political deals.</desc>
@@ -3758,18 +3672,6 @@
     <desc lang="es">En los años 70, Gru crece siendo un gran admirador de "Los salvajes seis", un supergrupo de villanos. Para demostrarles que puede ser malvado, diseña un plan con la esperanza de formar parte de la banda.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bf041f2fb8f77983fc2c6cc835205350?w=400" />
-  </programme>
-  <programme start="20261222025948 +0000" stop="20261222045808 +0000" channel="entclassic">
-    <title lang="es">Buenos días, Vietnam</title>
-    <desc lang="es">Durante la Guerra de Vietnam, Adrian Cronauer, un disc-jockey de la Fuerza Aérea de los Estados Unidos, llega a Saigón para entretener a los soldados desplegados en Vietnam. Al principio todo es diversión, pero poco a poco los jefes se darán cuenta de que sus comentarios acerc...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/199ec8d5ba4f746e99dd475e0d236045?w=400" />
-  </programme>
-  <programme start="20261222045808 +0000" stop="20261222065101 +0000" channel="entclassic">
-    <title lang="es">Terminator: El exterminador</title>
-    <desc lang="es">Los Ángeles, año 2029. Las máquinas dominan el mundo. Los rebeldes que luchan contra ellas tienen como líder a John Connor, un hombre que nació en los años ochenta. Para acabar con la rebelión, las máquinas deciden enviar al pasado a un robot -Terminator- cuya misión será elim...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9e58657f715f8daf6ad85a18448c79b8?w=400" />
   </programme>
   <programme start="20261222065101 +0000" stop="20261222085936 +0000" channel="entclassic">
     <title lang="es">El Cabo del Miedo</title>
@@ -4487,18 +4389,6 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7fb177829ccc48e195becfe3dcd15d66?w=400" />
   </programme>
-  <programme start="20261222030204 +0000" stop="20261222044416 +0000" channel="entlife">
-    <title lang="es">Un par nada ejemplar</title>
-    <desc lang="es">Tras estrellar el vehículo de la empresa, Danny y Wheeler, dos vendedores de una bebida energética, son arrestados y condenados a realizar ciento cincuenta horas de servicio a la comunidad y deben ocuparse de un adolescente antisocial.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/dc468e02e6af1eac1bada17913f89b7b?w=400" />
-  </programme>
-  <programme start="20261222044416 +0000" stop="20261222064842 +0000" channel="entlife">
-    <title lang="es">Terciopelo azul</title>
-    <desc lang="es">Una mañana, Jeffrey Beaumont (Kyle MacLachlan), después de visitar a su padre en el hospital, encuentra entre unos arbustos una oreja humana. La guarda en una bolsa de papel y la lleva a la comisaría de policía, donde le atiende el detective Williams (George Dickerson), que es...</desc>
-    <category lang="es">Misterio</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74e4676ecb68f6b6f9644d6fa481c826?w=400" />
-  </programme>
   <programme start="20261222064842 +0000" stop="20261222090115 +0000" channel="entlife">
     <title lang="es">La Isla Siniestra</title>
     <desc lang="es">En el verano de 1954, los agentes judiciales Teddy Daniels (DiCaprio) y Chuck Aule (Ruffalo) son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina (Mortimer) que estaba recluida en el hospital psiquiátrico Ashecliffe, un...</desc>
@@ -5081,12 +4971,6 @@
     <category lang="es">Historia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3f56c7a93b111fecdb12262facb8f2ff?w=400" />
   </programme>
-  <programme start="20261222035958 +0000" stop="20261222060103 +0000" channel="entextreme">
-    <title lang="es">Guasón</title>
-    <desc lang="es">Arthur Fleck es un hombre ignorado por la sociedad, cuya motivación en la vida es hacer reír. Pero una serie de trágicos acontecimientos le llevarán a ver el mundo de otra forma.</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d384668805f89e99f1907fac2c2bc8c8?w=400" />
-  </programme>
   <programme start="20261222060103 +0000" stop="20261222072533 +0000" channel="entextreme">
     <title lang="es">Idiocracia</title>
     <desc lang="es">Tras un experimento militar fallido, el oficial Joe Bawers y la prostituta Rita despiertan quinientos años adelante en el futuro, en un mundo distópico en el que la selección natural ha favorecido a los más idiotas, debido a que se reproducen más. Esto ha resultado en una huma...</desc>
@@ -5542,18 +5426,6 @@
     <desc lang="es">Jessie y Mark deciden adoptar a Cody, un niño a quien le aterroriza dormir. Inicialmente creen que el origen de dicha fobia está en el traumático pasado del chico. Pero pronto se dan cuenta de la verdad: los sueños de Cody se proyectan en la realidad, y muchas veces lo que se...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3d00533226895d32d9ff841579b219f6?w=400" />
-  </programme>
-  <programme start="20261222025942 +0000" stop="20261222044543 +0000" channel="entcomedy">
-    <title lang="es">Comando Especial 2</title>
-    <desc lang="es">Después de pasar por la escuela secundaria (dos veces), se esperan grandes cambios para los oficiales Schmidt y Jenko cuando se infiltran en una universidad local. Pero cuando Jenko se encuentra con un espíritu afín en el equipo de fútbol, ​​y Schmidt se infiltra en la escena...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5247666afefb0e3ea7a9fdd8add17891?w=400" />
-  </programme>
-  <programme start="20261222044543 +0000" stop="20261222065154 +0000" channel="entcomedy">
-    <title lang="es">Ni en sueños</title>
-    <desc lang="es">Cuando Fred Flarsky (Seth Rogen) se reencuentra inesperadamente con el primer amor de su vida, que ahora es una de las mujeres más influyentes del mundo, Charlotte Field (Charlize Theron), logra llamar su atención gracias a su peculiar sentido del humor y a su visión idealista...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b13ce1ca78ba952ce254cd13ffa808ca?w=400" />
   </programme>
   <programme start="20261222065154 +0000" stop="20261222085949 +0000" channel="entcomedy">
     <title lang="es">3000 millas al infierno</title>
@@ -6391,37 +6263,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/217f709b1cd5dd093267d84dfae4ed82?w=400" />
   </programme>
-  <programme start="20261222050729 +0000" stop="20261222061811 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222061811 +0000" stop="20261222072853 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222072853 +0000" stop="20261222084123 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222084123 +0000" stop="20261222104201 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222104201 +0000" stop="20261222114729 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222114729 +0000" stop="20261222125050 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261222125050 +0000" stop="20261222135200 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261222131530 +0000" stop="20261222135200 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
     <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
     <category lang="es">Deportes</category>
@@ -6506,7 +6348,57 @@
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261223085143 +0000" stop="20261223105201 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261223085143 +0000" stop="20261223105221 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223105221 +0000" stop="20261223115749 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223115749 +0000" stop="20261223130110 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223130110 +0000" stop="20261223140220 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223140220 +0000" stop="20261223150418 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223150418 +0000" stop="20261223160905 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223160905 +0000" stop="20261223171039 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223171039 +0000" stop="20261223183341 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223183341 +0000" stop="20261223194423 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223194423 +0000" stop="20261223205653 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261223205653 +0000" stop="20261223225711 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
