@@ -39,40 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261224025921 +0000" stop="20261224031057 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El regreso de Squim</sub-title>
-    <desc lang="es">Después de comprar un espejo mágico, Pim conoce a Squim. Charlie se mete a fondo en lugares muy oscuros de Internet... MUY oscuros.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/221e2cd91b30494f4b454605f9204612?w=400" />
-  </programme>
-  <programme start="20261224031057 +0000" stop="20261224033108 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Shmaloogles</sub-title>
-    <desc lang="es">Pim, Charlie y Flint descubren un nuevo reino lleno de personajes extravagantes. Pero algo sucede, y Pim ahora tiene su propia aventura... ¿Qué?</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d8c8ef69e5c46bfb247e19f39fe8a365?w=400" />
-  </programme>
-  <programme start="20261224033108 +0000" stop="20261224040010 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Sin título</sub-title>
-    <desc lang="es">Caine usa las ideas de la caja de sugerencias y guía a la pandilla a través de una serie de aventuras. Pomni está en una posición de poder.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3205dc501d4acdd50019b78d339ac76b?w=400" />
-  </programme>
-  <programme start="20261224040010 +0000" stop="20261224044945 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Más</sub-title>
-    <desc lang="es">Walt considera una oferta para regresar al narcotráfico; la obsesión de Hank por atrapar a "Heisenberg" trae problemas para Jesse.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c1b7be17daaba43e500aec93b5136878?w=400" />
-  </programme>
-  <programme start="20261224044945 +0000" stop="20261224063934 +0000" channel="entchannel">
-    <title lang="es">Miseria</title>
-    <desc lang="es">El novelista Paul Sheldon choca su auto en una carretera nevada de Colorado. Annie Wilkes, el "fanático número uno" de la heroína Misery Chastaine, lo encuentra. Annie también es algo inestable, y Paul se encuentra lisiado, drogado y a su merced.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/349bffa4d82792ef209f6b5c0b1c708c?w=400" />
-  </programme>
   <programme start="20261224063934 +0000" stop="20261224082907 +0000" channel="entchannel">
     <title lang="es">2 policias en apuros</title>
     <desc lang="es">Two street-wise Chicago cops have to shake off some rust after returning from a Key West vacation to pursue a drug dealer who nearly killed them in the past.</desc>
@@ -743,18 +709,6 @@
     <desc lang="es">Lisa se compra la nueva muñeca Stacy Malibú parlante. Cuando Lisa oye hablar a su muñeca, se da cuenta rápidamente que sus frases son muy machistas y que influirán negativamente en las niñas que la tengan. Para intentar evitarlo, Lisa visita a la inventora de la muñeca, que pe...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ec58f719dcda158007ab637d39a4e424?w=400" />
-  </programme>
-  <programme start="20261224030318 +0000" stop="20261224043119 +0000" channel="entfamily">
-    <title lang="es">Shrek 2</title>
-    <desc lang="es">Shrek y Fiona viajan al Reino de Muy Muy Lejano, donde los padres de Fiona son el Rey y la Reina, para celebrar su matrimonio. Cuando llegan, se dan cuenta de que no son tan bienvenidos como pensaban.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2a19dfe343678f645e00857447385f0e?w=400" />
-  </programme>
-  <programme start="20261224043119 +0000" stop="20261224060901 +0000" channel="entfamily">
-    <title lang="es">Vecinos invasores</title>
-    <desc lang="es">RJ, un mapache solitario, se ha metido en un problema muy grave al intentar robar el alimento de Vincent, un oso de cáracter antipático. Pues este ahora le manda, amenazándolo, a que se lo devuelva todo, en tan sólo una semana. De este modo, yendo en busca de los alimentos, se...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6f08d8cb87aa79d5ac5119fb4fcb4660?w=400" />
   </programme>
   <programme start="20261224060901 +0000" stop="20261224075128 +0000" channel="entfamily">
     <title lang="es">El Grinch</title>
@@ -2648,18 +2602,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261224025940 +0000" stop="20261224044334 +0000" channel="entmovies">
-    <title lang="es">Exterminio: El templo de huesos</title>
-    <desc lang="es">El Dr. Kelson se encuentra en una nueva relación impactante, con consecuencias que podrían cambiar el mundo tal como lo conocen, y el encuentro de Spike con Jimmy Crystal se convierte en una pesadilla de la que no puede escapar.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74d299fc17378694ed57921e8242326a?w=400" />
-  </programme>
-  <programme start="20261224044334 +0000" stop="20261224063804 +0000" channel="entmovies">
-    <title lang="es">Sector 9</title>
-    <desc lang="es">La violencia se produce después de que una raza extraterrestre obligada a vivir en condiciones parecidas a las de los barrios bajos de la Tierra encuentra un alma gemela en un agente del gobierno expuesto a su biotecnología.</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/439af69fbb111d921091c0a088fc3d80?w=400" />
-  </programme>
   <programme start="20261224063804 +0000" stop="20261224085845 +0000" channel="entmovies">
     <title lang="es">El Mundo Según Garp</title>
     <desc lang="es">A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.</desc>
@@ -3151,20 +3093,6 @@
     <desc lang="es">Después de haber entrenado y representado a los mejores púgiles, Frankie Dunn regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que es además su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención qu...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/747cd068dd298b0efcea80202d2983ed?w=400" />
-  </programme>
-  <programme start="20261224030051 +0000" stop="20261224035927 +0000" channel="entdrama">
-    <title lang="es">Los Vigilantes</title>
-    <sub-title lang="es">Episodio 7</sub-title>
-    <desc lang="es">An unexpected call puts Templeton back in the spotlight--and gets McNulty more attention than he expected. Bunk bucks at Landsman when ordered to help with the force's most recent red ball.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/515d2bbea28bc0d83cf983d8b93620a0?w=400" />
-  </programme>
-  <programme start="20261224035927 +0000" stop="20261224060127 +0000" channel="entdrama">
-    <title lang="es">Los Vigilantes</title>
-    <sub-title lang="es">Episodio 8</sub-title>
-    <desc lang="es">Baltimore's renewed police commitment brings fresh recruits to Daniels and McNulty, starting with Carver. Facing a new political challenge, Carcetti is forced to make dangerous political deals.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/eb137b7e499fad149edd88d40549aaa3?w=400" />
   </programme>
   <programme start="20261224060127 +0000" stop="20261224070144 +0000" channel="entdrama">
     <title lang="es">Banshee</title>
@@ -3811,18 +3739,6 @@
     <desc lang="es">Nos cuenta la extraordinaria historia de amistad que surge entre el joven Albert y un caballo llamado Joey, separándose sus caminos a causa de la Primera Guerra Mundial. El padre de Albert vende a Joey a la caballería del ejército británico para luchar en el frente. Joey será...</desc>
     <category lang="es">Bélica</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b2f1ab026d9dbcada985653e034c3ddd?w=400" />
-  </programme>
-  <programme start="20261224025943 +0000" stop="20261224045049 +0000" channel="entclassic">
-    <title lang="es">Cuerpos Ardientes</title>
-    <desc lang="es">Ned Racine, un joven abogado de Florida, lleva una vida normal hasta que conoce a Matty Walker, una tentadora y sensual mujer casada con un rico hombre de negocios. Ned pronto se da cuenta de que Matty es la clase de mujer por la que un hombre sería capaz de matar.</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/48a000a1d5280c0cfc4d1691e9c57e68?w=400" />
-  </programme>
-  <programme start="20261224045049 +0000" stop="20261224065252 +0000" channel="entclassic">
-    <title lang="es">La Guerra de los Roses</title>
-    <desc lang="es">La desintegración de un matrimonio perfecto, tan modélico que resultan insultantes sus vidas tan cómodas como vacías, se produce cuando la esposa, madre y ama de casa perfecta, con una eficaz y oronda sirvienta alemana que completa el cuadro familiar, cae en la cuenta de que d...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a3c3af3e6736cf2a2788b484d886087?w=400" />
   </programme>
   <programme start="20261224065252 +0000" stop="20261224085823 +0000" channel="entclassic">
     <title lang="es">Mente indomable</title>
@@ -4541,18 +4457,6 @@
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a776a419d72cb13ac7efd89e30f1e3d?w=400" />
   </programme>
-  <programme start="20261224030235 +0000" stop="20261224044641 +0000" channel="entlife">
-    <title lang="es">Gladiador: El desafío comienza</title>
-    <desc lang="es">Un chico de clase media se traslada a la dura zona sur de Chicago, donde se meterá como luchador en el mundo ilegal de las peleas de boxeo no autorizadas.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f5020045d3ed68989f31fcf56ae37ae8?w=400" />
-  </programme>
-  <programme start="20261224044641 +0000" stop="20261224062910 +0000" channel="entlife">
-    <title lang="es">El inquilino</title>
-    <desc lang="es">Patty y Drake compran una gran casa y para poder pagarla deciden alquilar el piso inferior. Y entonces comienzan sus problemas, porque su inquilino no está dispuesto ni a pagar el alquiler ni tampoco a marcharse. Sus planes son otros: se aprovechará de que la ley está de su pa...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e2183e6c6d5372b698f00554ef262be1?w=400" />
-  </programme>
   <programme start="20261224062910 +0000" stop="20261224090055 +0000" channel="entlife">
     <title lang="es">Tiempos Violentos</title>
     <desc lang="es">Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando lleg...</desc>
@@ -5148,12 +5052,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2a70dd399b74c7628e2522a5d4678252?w=400" />
   </programme>
-  <programme start="20261224035957 +0000" stop="20261224060842 +0000" channel="entextreme">
-    <title lang="es">El Cabo del Miedo</title>
-    <desc lang="es">Sam Bowden es un abogado corporativo de un pueblo pequeño. Max Cady es un violador psicótico tatuado, fumador de cigarros, que cita la Biblia. ¿Qué tienen en común? Hace catorce años, Sam era un defensor público asignado al juicio por violación de Max Cady, y cometió un grave...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/311508a55fdd68eed7e6525a036685a8?w=400" />
-  </programme>
   <programme start="20261224060842 +0000" stop="20261224085934 +0000" channel="entextreme">
     <title lang="es">John Wick 4</title>
     <desc lang="es">John Wick descubre un camino para derrotar a La Mesa. Pero antes de poder ganar su libertad, Wick deberá enfrentarse a un nuevo enemigo con poderosas alianzas en todo el mundo; y contra las fuerzas que convierten a viejos amigos en enemigos.</desc>
@@ -5609,18 +5507,6 @@
     <desc lang="es">En la agreste isla de Berk, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se distingue, desafiando siglos de tradición al entablar amistad con Desdentao, un temido dragón Furia Nocturna. Su improbable vínculo revela la verdadera naturaleza de...</desc>
     <category lang="es">Fantasía</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/acf468a398fc17922eed38fd3ae9371e?w=400" />
-  </programme>
-  <programme start="20261224025933 +0000" stop="20261224044008 +0000" channel="entcomedy">
-    <title lang="es">Ted</title>
-    <desc lang="es">Cuando John Bennett (Mark Wahlberg) era pequeño, deseaba que su osito de peluche Ted fuera un oso de verdad y, por desgracia, su sueño se hizo realidad. Más de veinte años después, Ted sigue con John y saca de quicio a su novia Lori, que empieza a perder la paciencia. Para col...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bddd8ae26f12a2d1d5383c530be2e7a7?w=400" />
-  </programme>
-  <programme start="20261224044008 +0000" stop="20261224064027 +0000" channel="entcomedy">
-    <title lang="es">Dos Tipos Peligrosos</title>
-    <desc lang="es">En la década de 1970, en Los Ángeles, un par de detectives privados incompatibles investigan una chica desaparecida y la misteriosa muerte de una estrella porno.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a2df8886c919508b00974eca32d00ea9?w=400" />
   </programme>
   <programme start="20261224064027 +0000" stop="20261224085957 +0000" channel="entcomedy">
     <title lang="es">Los espíritus de la isla</title>
@@ -6470,37 +6356,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/072083cb81d550ac68ecde3b3484d6a4?w=400" />
   </programme>
-  <programme start="20261224041415 +0000" stop="20261224051549 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224051549 +0000" stop="20261224063851 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224063851 +0000" stop="20261224074933 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224074933 +0000" stop="20261224090203 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224090203 +0000" stop="20261224110241 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224110241 +0000" stop="20261224120809 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261224120809 +0000" stop="20261224131130 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261224125729 +0000" stop="20261224131130 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
     <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
     <category lang="es">Deportes</category>
