@@ -39,34 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261226030039 +0000" stop="20261226031202 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El episodio de Glep</sub-title>
-    <desc lang="es">Por fin conocemos a Glep, el personaje verde que se sienta en el puf y escupe al suelo y cosas por el estilo. *Te gruñe*</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7aebcfb6f52cf6f0a8113d9872f82344?w=400" />
-  </programme>
-  <programme start="20261226031202 +0000" stop="20261226033009 +0000" channel="entchannel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El gran día de Desmond</sub-title>
-    <desc lang="es">Una pequeña empresa dedicada a llevar la felicidad a todas partes recibe la llamada de una madre pidiendo que ayuden a su hijo a sonreír de nuevo. Pero será más complicado de lo que parece.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1303512e5950b6e873fae3c1624f567e?w=400" />
-  </programme>
-  <programme start="20261226033009 +0000" stop="20261226040420 +0000" channel="entchannel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Les dimos armas</sub-title>
-    <desc lang="es">Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/984abb51c65c0197569232d4c6146991?w=400" />
-  </programme>
-  <programme start="20261226040420 +0000" stop="20261226045208 +0000" channel="entchannel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Atardecer</sub-title>
-    <desc lang="es">Walt vuelve al narcotráfico en el laboratorio de Gus, pero el descubrimiento de su vieja casa rodante lo fuerza a él y a Jesse a actuar para que Hank no los descubra.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5b8c0d0d8013bc2451ebc2bc8144b5b1?w=400" />
-  </programme>
   <programme start="20261226045208 +0000" stop="20261226063515 +0000" channel="entchannel">
     <title lang="es">Gladiador: El desafío comienza</title>
     <desc lang="es">Un chico de clase media se traslada a la dura zona sur de Chicago, donde se meterá como luchador en el mundo ilegal de las peleas de boxeo no autorizadas.</desc>
@@ -753,18 +725,6 @@
     <desc lang="es">Homero quiere entradas para el partido de los Átomos, el equipo de fútbol americano de Springfield, pero no puede conseguir ninguna. Ned Flanders gana dos en un programa de radio e invita a Homero, quien acepta a ir con él a regañadientes. Homero y Ned se lo pasan tan bien, qu...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d8dee2ded9831181065600c0e4fb0da7?w=400" />
-  </programme>
-  <programme start="20261226030220 +0000" stop="20261226043554 +0000" channel="entfamily">
-    <title lang="es">Bichos: Una Aventura en Miniatura</title>
-    <desc lang="es">Un viaje al diminuto mundo de los bichos, pero en dimensión de tamaño natural y aventuras que se encuentran en cada hoja de árbol. Flik, una hormiga muy ingeniosa que lucha por la libertad de los bichos del mundo, contrata a bichos guerreros para defender su colonia de un grup...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/20e3808a24cf35ef32407e135c0ca22c?w=400" />
-  </programme>
-  <programme start="20261226043554 +0000" stop="20261226060243 +0000" channel="entfamily">
-    <title lang="es">Gato con Botas</title>
-    <desc lang="es">"Gato con botas" se sitúa en el tiempo como la precuela de Shrek 2. Mucho tiempo antes de conocer a Shrek, el Gato con Botas emprendió un viaje aliándose con el ingenioso Humpty Dumpty y con la avispada Kitty Softpaws para robar el famoso ganso de los huevos de oro.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7c35a1ba92da7e06d3744c4ba2e03a43?w=400" />
   </programme>
   <programme start="20261226060243 +0000" stop="20261226073925 +0000" channel="entfamily">
     <title lang="es">Elementos</title>
@@ -2640,13 +2600,7 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261226025959 +0000" stop="20261226044240 +0000" channel="entmovies">
-    <title lang="es">Los sospechosos de siempre</title>
-    <desc lang="es">Retenidos en una sala de interrogatorios de Los Ángeles, Verbal Kint intenta convencer a los federales de que un señor del crimen mítico, Keyser Soze, no solo existe, sino que también fue responsable de atraer a él y a sus cuatro socios a un robo de varios millones de dólares...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/36522756b6d3a10693079eec05f04064?w=400" />
-  </programme>
-  <programme start="20261226044240 +0000" stop="20261226064036 +0000" channel="entmovies">
+  <programme start="20261226044808 +0000" stop="20261226064036 +0000" channel="entmovies">
     <title lang="es">Ted 2</title>
     <desc lang="es">Se trata de una secuela de la exitosa comedia escrita y dirigida por el cómico Seth MacFarlane. Recién casados Ted y Tami-Lynn deciden tener un bebé. John se ofrece en donar su esperma para que su mejor amigo pueda cumplir su sueño de tener un hijo, pero inesperadamente recibe...</desc>
     <category lang="es">Comedia</category>
@@ -3155,20 +3109,6 @@
     <desc lang="es">Comedia de enredos y aventuras juveniles que cuenta la historia de una chica que planeaba pasar una velada especial cuando su novio la cancela. Entonces accede a hacer de niñera de dos hermanos, un adolescente y la pequeña Sara, pero cuando parece que va a pasar una noche tran...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e49ec2ea03193c66d4083301d3c1ade6?w=400" />
-  </programme>
-  <programme start="20261226030257 +0000" stop="20261226050007 +0000" channel="entdrama">
-    <title lang="es">Fallout</title>
-    <sub-title lang="es">El pasado</sub-title>
-    <desc lang="es">Todos quieren salvar al mundo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/effc2e66f0e4fe4ab625542754a5ef82?w=400" />
-  </programme>
-  <programme start="20261226050007 +0000" stop="20261226060001 +0000" channel="entdrama">
-    <title lang="es">Call of the Night</title>
-    <sub-title lang="es">3.ª noche: Estás sangrando mucho</sub-title>
-    <desc lang="es">Ko se reencuentra con Akira, una vieja amiga de la infancia quien le expresa su preocupación por no verlo en la escuela últimamente.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc7f7ec0a8e58aab8f705e49eefa7e2?w=400" />
   </programme>
   <programme start="20261226060001 +0000" stop="20261226063003 +0000" channel="entdrama">
     <title lang="es">Barry</title>
@@ -3822,12 +3762,6 @@
     <desc lang="es">Nelson es un hombre dedicado a su carrera publicitaria en San Francisco. Un día, tomando un examen de conducir en el DMV, encuentra a Sara. Es muy diferente de las otras mujeres en su vida. Nelson hace que ella deje pasar la toma de la prueba y más tarde ese día le detecta. Un...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b1260f48ee48eff4b3c9ec658afef348?w=400" />
-  </programme>
-  <programme start="20261226030221 +0000" stop="20261226044524 +0000" channel="entclassic">
-    <title lang="es">Mi vida es mi vida</title>
-    <desc lang="es">Robert Dupea spends his days doing various odd jobs, drinking and womanizing until an encounter with his sister makes him revisit his past.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/80304f913ee887c887de1d81d12d0eb1?w=400" />
   </programme>
   <programme start="20261226044524 +0000" stop="20261226065920 +0000" channel="entclassic">
     <title lang="es">En el nombre del padre</title>
@@ -4563,12 +4497,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/21831a93d38f763ce5684599c5ab8042?w=400" />
   </programme>
-  <programme start="20261226030258 +0000" stop="20261226050353 +0000" channel="entlife">
-    <title lang="es">Los Intocables</title>
-    <desc lang="es">Chicago, años 30. Época de la Ley Seca. El idealista agente federal Eliot Ness persigue implacablemente al gángster Al Capone, amo absoluto del crimen organizado en la ciudad. La falta de pruebas le impide acusarlo de asesinato, extorsión y comercio ilegal de alcohol, pero Nes...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/18af11166e205dd9f6bfbef73767ba04?w=400" />
-  </programme>
   <programme start="20261226050353 +0000" stop="20261226070023 +0000" channel="entlife">
     <title lang="es">Tres anuncios por un crimen</title>
     <desc lang="es">Mildred Hayes , una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la Policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será co...</desc>
@@ -5165,13 +5093,7 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7bd28a0155133f182b9f03a210fa43da?w=400" />
   </programme>
-  <programme start="20261226035924 +0000" stop="20261226060253 +0000" channel="entextreme">
-    <title lang="es">Avión Presidencial</title>
-    <desc lang="es">El Presidente de los EE.UU., James Marshall, regresa de un viaje oficial a Rusia a bordo del Boing 747 Presidencial, el famoso Air Force One. Un grupo terrorista ruso se apodera del avión y toma como rehenes a la familia y a los miembros del equipo presidencial.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b9ee0012f437f66a1b61aa9def51f516?w=400" />
-  </programme>
-  <programme start="20261226060253 +0000" stop="20261226085955 +0000" channel="entextreme">
+  <programme start="20261226060208 +0000" stop="20261226085955 +0000" channel="entextreme">
     <title lang="es">El resplandor</title>
     <desc lang="es">Una familia se dirige a un hotel aislado durante el invierno donde una presencia siniestra influye en la violencia del padre, mientras que su hijo psíquico ve horribles presentimientos tanto del pasado como del futuro.</desc>
     <category lang="es">Terror</category>
@@ -5633,13 +5555,7 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/987a16a200d55cf01e14840db89ff9d0?w=400" />
   </programme>
-  <programme start="20261226025944 +0000" stop="20261226043402 +0000" channel="entcomedy">
-    <title lang="es">La cruda verdad</title>
-    <desc lang="es">Abby Ritcher es una joven productora de un programa matutino de TV de Sacramento que tiene problemas para el amor. Su búsqueda de "el hombre perfecto" le ha dejado soltera y sin esperanzas, y está llegando a pensar que está incapacitada para el romance. A Abby le espera una bu...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f0754c09962e5a8e40e945182fbe5e55?w=400" />
-  </programme>
-  <programme start="20261226043402 +0000" stop="20261226063542 +0000" channel="entcomedy">
+  <programme start="20261226043858 +0000" stop="20261226063542 +0000" channel="entcomedy">
     <title lang="es">La Guerra de los Roses</title>
     <desc lang="es">La desintegración de un matrimonio perfecto, tan modélico que resultan insultantes sus vidas tan cómodas como vacías, se produce cuando la esposa, madre y ama de casa perfecta, con una eficaz y oronda sirvienta alemana que completa el cuadro familiar, cae en la cuenta de que d...</desc>
     <category lang="es">Comedia</category>
@@ -6499,37 +6415,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/75cdde500b64ff096226c9ef9ac8dfc4?w=400" />
   </programme>
-  <programme start="20261226035448 +0000" stop="20261226043455 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226043455 +0000" stop="20261226053629 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226053629 +0000" stop="20261226065931 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226065931 +0000" stop="20261226081013 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226081013 +0000" stop="20261226092243 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226092243 +0000" stop="20261226112321 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261226112321 +0000" stop="20261226122849 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261226121241 +0000" stop="20261226122849 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
     <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
     <category lang="es">Deportes</category>
