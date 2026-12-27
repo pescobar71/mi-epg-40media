@@ -39,36 +39,6 @@
   <channel id="el-destape">
     <display-name>El Destape</display-name>
   </channel>
-  <programme start="20261227045304 +0000" stop="20261227065907 +0000" channel="entchannel">
-    <title lang="es">3000 millas al infierno</title>
-    <desc lang="es">Era un plan bastante ingenioso: robe el cuarto de cuenta del Casino de Riviera durante una convención del imitador de Elvis. Pero Thomas Murphy decidió guardar todo el dinero para sí y pegó un tiro a todos sus compañeros, incluso la exestafa recientemente liberada Michael Zane...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6884e10af2b4d6ab6589fd2cd63f1eb?w=400" />
-  </programme>
-  <programme start="20261227065907 +0000" stop="20261227083420 +0000" channel="entchannel">
-    <title lang="es">En La Boca Del Miedo</title>
-    <desc lang="es">Un investigador de seguros comienza a descubrir que el impacto que los libros de un escritor de terror tienen en sus fanáticos es más que inspirador.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b1fefeb014cb7babd007b6efb1bea436?w=400" />
-  </programme>
-  <programme start="20261227083420 +0000" stop="20261227100337 +0000" channel="entchannel">
-    <title lang="es">Comando</title>
-    <desc lang="es">John Matrix es un ex-coronel de una unidad de Fuerzas Especiales del Ejército de los Estados Unidos y padre soltero, que se ha retirado a vivir en una cabaña en la montaña junto a su hija Jenny. Sin saberlo él, sus ex-compañeros en el ejército están siendo asesinados uno a uno...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2165b7ddce48d5cbf6df32af07eb8b9c?w=400" />
-  </programme>
-  <programme start="20261227100337 +0000" stop="20261227114705 +0000" channel="entchannel">
-    <title lang="es">El día de la marmota</title>
-    <desc lang="es">Un meteorólogo narcisista de televisión, junto con su atractiva pero distante productor y camarógrafo, es enviado a informar sobre el Día de la Marmota en la pequeña ciudad de Punxsutawney, donde se encuentra repitiendo el mismo día una y otra vez.</desc>
-    <category lang="es">Romance</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a919ce12da7bce0fe65f1ec2d40cced5?w=400" />
-  </programme>
-  <programme start="20261227114705 +0000" stop="20261227134833 +0000" channel="entchannel">
-    <title lang="es">Ghostbusters: El Legado</title>
-    <desc lang="es">Cuando una madre soltera y dos niños llegan a un pequeño pueblo, ellos comienzan a descubrir la conexión entre los cazafantasmas originales y el legado secreto que dejó su abuelo.</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1180bc0c742dd26dfac005e98ae8c603?w=400" />
-  </programme>
   <programme start="20261227134833 +0000" stop="20261227160257 +0000" channel="entchannel">
     <title lang="es">Ready Player One: Comienza el juego</title>
     <desc lang="es">La historia sucede en 2045, con el mundo al borde del caos y el colapso. Pero la gente encuentra la salvación en OASIS, universo expansivo de realidad virtual creado por el brillante y excéntrico James Halliday. Halliday muere y su inmensa fortuna será heredada por la primera...</desc>
@@ -733,58 +703,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/65ec5ec0f97bfe626ad06e547d599a34?w=400" />
   </programme>
-  <programme start="20261227060626 +0000" stop="20261227074428 +0000" channel="entfamily">
-    <title lang="es">Los tipos malos 2</title>
-    <desc lang="es">Un genial equipo de animales que no respetan la ley, los ahora muy reformados Tipos Malos, se esfuerzan (mucho, muchísimo) en ser buenos, pero se ven envueltos involuntariamente en un golpe de envergadura mundial planeado por un inesperado grupo de criminales: las Tipas Malas.</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53e64dc703936d29b4779fcbac1e72a9?w=400" />
-  </programme>
-  <programme start="20261227074428 +0000" stop="20261227092542 +0000" channel="entfamily">
-    <title lang="es">Jack Frost</title>
-    <desc lang="es">Jack Frost, un cantante que se pasa la mayor parte del tiempo viajando, no puede ocuparse tanto como quisiera de su hijo Charlie. Cuando muere en un accidente de automóvil, Charlie se queda muy triste hasta que Jack regresa reencarnado en un muñeco de nieve.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4620e0f1410c68812c7b5a38850b1472?w=400" />
-  </programme>
-  <programme start="20261227092542 +0000" stop="20261227112244 +0000" channel="entfamily">
-    <title lang="es">El planeta de los simios</title>
-    <desc lang="es">Una tripulación de astronautas se estrelló en un planeta en un futuro lejano donde los simios parlantes inteligentes son la especie dominante, y los humanos son los oprimidos y esclavos.</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b89e731b2bb8a741eb8ff0569ca9c632?w=400" />
-  </programme>
-  <programme start="20261227112244 +0000" stop="20261227133049 +0000" channel="entfamily">
-    <title lang="es">El Quinto Elemento</title>
-    <desc lang="es">Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/763ea1897c8acd01ff51990b5a423102?w=400" />
-  </programme>
-  <programme start="20261227133049 +0000" stop="20261227140127 +0000" channel="entfamily">
-    <title lang="es">Henry Monstruito</title>
-    <sub-title lang="es">Buenos días, Villa Rugido / Fuga en la guardería</sub-title>
-    <desc lang="es">Cobby y su amiga Hildy construyen una emisora de radio y parece que Henry tiene talento innato para ser locutor. Henry está jugando con Ivor cuando Popá le dice que se lo lleva a la guardería.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b8abb28bc55fda63e3d2474e859bc675?w=400" />
-  </programme>
-  <programme start="20261227140127 +0000" stop="20261227143130 +0000" channel="entfamily">
-    <title lang="es">Los Imaginadores</title>
-    <sub-title lang="es">Imagination Movers_S02E18_Bye Bye Butterfly</sub-title>
-    <desc lang="es">Dr. Flutter, a flustered scientist, who is in charge of the museum's new butterfly conservatory announces that one of the butterflies has escaped and flown into the Warehouse. She desperately needs the Mover's help to capture this rare butterfly.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7e75ccf93d1fb04c7327a3c6590ecaee?w=400" />
-  </programme>
-  <programme start="20261227143130 +0000" stop="20261227150030 +0000" channel="entfamily">
-    <title lang="es">Es Pony</title>
-    <sub-title lang="es">Episodio 10</sub-title>
-    <desc lang="es">Annie and Pony's plan to teach a scrawny chicken confidence backfires when it terrorizes the city. Annie and Pony try to help Gerry pass the test to become a museum tour guide.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d11dd77dbca202879e48a2ba4daa601?w=400" />
-  </programme>
-  <programme start="20261227150030 +0000" stop="20261227153017 +0000" channel="entfamily">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Una momia bastante egipcia</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6467978e16517a1ea3423120eb0aa955?w=400" />
-  </programme>
-  <programme start="20261227153017 +0000" stop="20261227160106 +0000" channel="entfamily">
+  <programme start="20261227152407 +0000" stop="20261227160106 +0000" channel="entfamily">
     <title lang="es">ALF</title>
     <sub-title lang="es">Trama familiar</sub-title>
     <desc lang="es">Dorothy thinks ALF's favorite TV soap opera is sleaze, and shows him her favorite which ALF thinks is boring. Angered, ALF argues that he could write a better script than the writers. So ALF actually writes a script and sends it in.</desc>
@@ -2596,36 +2515,6 @@
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
   </programme>
-  <programme start="20261227051252 +0000" stop="20261227072324 +0000" channel="entmovies">
-    <title lang="es">El Vicepresidente: Más allá del poder</title>
-    <desc lang="es">George W. Bush, gobernador de Texas, elige como su mano derecha para las elecciones presidenciales del año 2000 a Dick Cheney, presidente ejecutivo de Halliburton Co. Esta es la historia de cómo Cheney llegó a disponer de un poder casi ilimitado.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1624d8c0cafbd56658eb080135b71d0c?w=400" />
-  </programme>
-  <programme start="20261227072324 +0000" stop="20261227085939 +0000" channel="entmovies">
-    <title lang="es">El Juez</title>
-    <desc lang="es">Hank Palmer, un importante abogado, regresa a su hogar tras la muerte de su madre. Se entera entonces de que su padre, un juez alcohólico con quien no se trata, es sospechoso de haber cometido un crimen. Hank decide investigar el caso.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/62664640905c7b7f52b5dc40bf0c3ffd?w=400" />
-  </programme>
-  <programme start="20261227085939 +0000" stop="20261227104627 +0000" channel="entmovies">
-    <title lang="es">007: Quantum</title>
-    <desc lang="es">James Bond se sumerge en el misterio al tratar de evitar que una misteriosa organización elimine el recurso más valioso de un país.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d52acf63ba9fcdde5e2e16a87718694a?w=400" />
-  </programme>
-  <programme start="20261227104627 +0000" stop="20261227115833 +0000" channel="entmovies">
-    <title lang="es">Kim Possible: Todo un drama</title>
-    <desc lang="es">El Dr. Drakken tiene un nuevo y malvado plan para dominar el planeta, pro su éxito depende de encontrar el punto débil de Kim Posible. ¿Esta debilidad, tendrá algo que ver con un chico llamado Eric? Kim está totalmente distraída con la fiesta de fin de curso, mientras Ron está...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a74f9a5b9d740801400a21a5f6a79df?w=400" />
-  </programme>
-  <programme start="20261227115833 +0000" stop="20261227134600 +0000" channel="entmovies">
-    <title lang="es">La propuesta</title>
-    <desc lang="es">Cuando se entera de que está en peligro de perder su estatus de visado y de ser deportada, la arrogante redactora de libros Margaret Tate obliga a su asistente, Andrew Paxton, a casarse con ella.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e14d8f22aed6d13053abc0e22015d1fa?w=400" />
-  </programme>
   <programme start="20261227134600 +0000" stop="20261227155838 +0000" channel="entmovies">
     <title lang="es">Rápidos y Furiosos: Hobbs y Shaw</title>
     <desc lang="es">Desde que Hobbs, agente del Servicio de Seguridad Diplomática de Estados Unidos, y el británico Shaw, proscrito sin ley, se enfrentaron por primera vez, solo han intercambiado bofetadas y malas palabras. Pero cuando las despiadadas acciones de Brixton, un anarquista cibergenét...</desc>
@@ -3099,45 +2988,6 @@
     <desc lang="es">Bugs Bunny y su equipo desafían a los Nerdlucks (un grupo de pequeños extraterrestres) a un partido de baloncesto para decidir si los Looney Tunes permanecen en la Tierra o se trasladan a una lejana galaxia para trabajar en un parque de atracciones de Montaña Tontolandia. Los...</desc>
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9725b3fa86bbf165f0c9b2311e3e3e8b?w=400" />
-  </programme>
-  <programme start="20261227060001 +0000" stop="20261227070122 +0000" channel="entdrama">
-    <title lang="es">The Pacific</title>
-    <sub-title lang="es">Episodio 4</sub-title>
-    <desc lang="es">After leaving Melbourne, the weather works against the leathernecks as Leckie falls seriously ill and Sledge gets assigned to New Britain.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2fc6c288425d46904cedba46bc46db44?w=400" />
-  </programme>
-  <programme start="20261227070122 +0000" stop="20261227074732 +0000" channel="entdrama">
-    <title lang="es">El Escudo</title>
-    <sub-title lang="es">Episodio 7</sub-title>
-    <desc lang="es">Shane contacts the Armenian mob and collects information against the Strike Team, in order to protect himself from Vic. Meanwhile, Vic learns that Hernan lied about the San Marcos massacre when the Byz Lats retaliate against the S...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/223bd68313a02547ea6640c1bb60afe5?w=400" />
-  </programme>
-  <programme start="20261227074732 +0000" stop="20261227091637 +0000" channel="entdrama">
-    <title lang="es">Por mandato del cielo</title>
-    <sub-title lang="es">Expiación con sangre</sub-title>
-    <desc lang="es">Pyre y Taba se embarcan en una cacería humana interestatal.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ae59011b8307a1d686412887419ac758?w=400" />
-  </programme>
-  <programme start="20261227091637 +0000" stop="20261227105811 +0000" channel="entdrama">
-    <title lang="es">¿Quién engañó a Roger Rabbit?</title>
-    <desc lang="es">La estrella de animación Roger Rabbit teme que su esposa Jessica lo engañe con alguien, por lo que el estudio decide contratar al detective Eddie Valiant para que la espíe, pero todo cambia súbitamente cuando encuentran el cadáver de Marvin Acme y Roger es el principal sospech...</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b7cd28833300f2b261cf8e8c020bd5b6?w=400" />
-  </programme>
-  <programme start="20261227105811 +0000" stop="20261227124620 +0000" channel="entdrama">
-    <title lang="es">¿... Y dónde están las rubias?</title>
-    <desc lang="es">Dos hermanos y agentes del FBI, Kevin y Marcus, han desempeñado y fracasado torpemente en casos que se les han asignado y su jefe enojado les advierte que la próxima vez que hagan mal cualquier misión serán despedidos. Ambos se disponen a esforzarse por tratar de no volver a f...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e3180366eddb600ed44ba8230f948c57?w=400" />
-  </programme>
-  <programme start="20261227124620 +0000" stop="20261227141926 +0000" channel="entdrama">
-    <title lang="es">Rocky IV</title>
-    <desc lang="es">Nuevas aventuras tanto personales como deportivas del boxeador Rocky Balboa, que en esta ocasión debe enfrentarse a un duro y frío boxeador soviético, llamado Ivan Drago.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74420c7497da60347ed78268846b8e92?w=400" />
   </programme>
   <programme start="20261227141926 +0000" stop="20261227155523 +0000" channel="entdrama">
     <title lang="es">Soul</title>
@@ -3737,71 +3587,6 @@
     <desc lang="es">En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes...</desc>
     <category lang="es">Romance</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/18437f2e59b3ee9429a71499de795b5e?w=400" />
-  </programme>
-  <programme start="20261227045751 +0000" stop="20261227065437 +0000" channel="entclassic">
-    <title lang="es">Pánico y locura en Las Vegas</title>
-    <desc lang="es">Raoul Duke y su abogado, el Dr. Gonzo, conducen un descapotable rojo a través del desierto de Mojave hasta Las Vegas con una maleta llena de drogas para cubrir una carrera de motos. A medida que su consumo de drogas aumenta a un ritmo alarmante, el dúo drogado destroza su habi...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2170309dd2f7a62cf5e1810c204f7763?w=400" />
-  </programme>
-  <programme start="20261227065437 +0000" stop="20261227090032 +0000" channel="entclassic">
-    <title lang="es">Hombres de honor</title>
-    <desc lang="es">Carl Brashear nació en Kentucky en el seno de una familia de campesinos negros cuya vida ha estado siempre marcada por el racismo. Mac, el padre de Carl, le enseñó desde niño el valor de la perseverancia como arma para vencer los obstáculos y alcanzar sus sueños. Carl sueña co...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/176d12beaa68da1c872594ef5027d375?w=400" />
-  </programme>
-  <programme start="20261227090032 +0000" stop="20261227103141 +0000" channel="entclassic">
-    <title lang="es">Ace Ventura: Cuando la naturaleza llama</title>
-    <desc lang="es">Intentando superar el trauma que le ha dejado el fracaso de su última misión, el inefable detective Ace Ventura, ahora un monasterio budista, es convocado en un peligroso viaje en las selvas de África para encontrar a Shikaka, un animal sagrado desaparecido de la tribu Wachati.</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3adc450b9cc673b588727746df872f5a?w=400" />
-  </programme>
-  <programme start="20261227103141 +0000" stop="20261227120011 +0000" channel="entclassic">
-    <title lang="es">Ace Ventura: Detective de Mascotas</title>
-    <desc lang="es">El detective Ace Ventura, especializado en rescatar animales secuestrados, recibe el encargo de localizar y rescatar el delfin Copo de Nieve, mascota del equipo de fútbol de Miami, que ha sido secuestrado el día anterior a la gran final que debe disputar el equipo.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d917373ec98030526e48831109673036?w=400" />
-  </programme>
-  <programme start="20261227120011 +0000" stop="20261227123129 +0000" channel="entclassic">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">El cumpleaños fúnebre de Don Ramón</sub-title>
-    <desc lang="es">Don Ramón no se está sintiendo bien. Y la situación empeora cuando cree que todos los vecinos están armando alguna cosa contra él. Por eso, le pide ayuda al Chavo para descubrir lo que está aconteciendo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/94fcb832d4f40086a899cd2b5589b1e2?w=400" />
-  </programme>
-  <programme start="20261227123129 +0000" stop="20261227130116 +0000" channel="entclassic">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Búsqueda del enfermo</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/94203cd185cf56633b38e52c838201ef?w=400" />
-  </programme>
-  <programme start="20261227130116 +0000" stop="20261227133116 +0000" channel="entclassic">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">Desafío Familiar</sub-title>
-    <desc lang="es">Un enorme nivel de azúcar hace que Baby rebote en las paredes, y así es como consigue un misterioso golpe que se transforma en un majestuoso cuerno dorado. Resulta que el cuerno es el signo del líder profetizado de los dinosaurios, por lo que Baby se convierte en el rey... lo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cf8c64242cd87fab3b54c7dc68e7399f?w=400" />
-  </programme>
-  <programme start="20261227133116 +0000" stop="20261227140134 +0000" channel="entclassic">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">No es fácil ser verde</sub-title>
-    <desc lang="es">Willie is making the final changes to Brian's song in the school pageant where the kids dress as vegetables. Unfortunately, Brian forgets the lyrics. ALF, who has been introduced to rap music by Lynn, offers to help.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ea185ad8ab2880d50e2fcac09ff281be?w=400" />
-  </programme>
-  <programme start="20261227140134 +0000" stop="20261227143136 +0000" channel="entclassic">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">El sargento se enfurece</sub-title>
-    <desc lang="es">Una epidemia de sarampión azota a Los Ángeles dejando a muchas personas en cuarentena. Cuando un precioso cáliz llega al pueblo, el ayudante del cura intentará robarlo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c750f127f922ff0bafa380cf3ccf5d1c?w=400" />
-  </programme>
-  <programme start="20261227143136 +0000" stop="20261227145935 +0000" channel="entclassic">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">El mal tercio 2</sub-title>
-    <desc lang="es">Val y C.C. consiguen citas mientras Fran está tratando de seguir el consejo de su terapeuta de enfocarse en sí misma sin estar en una constante búsqueda de pareja.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e545124003019467fa67d0ab72c931b9?w=400" />
   </programme>
   <programme start="20261227145935 +0000" stop="20261227171512 +0000" channel="entclassic">
     <title lang="es">Batman inicia</title>
@@ -4472,50 +4257,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/700747555caa82324d743ae1e0f3db2b?w=400" />
   </programme>
-  <programme start="20261227045524 +0000" stop="20261227065648 +0000" channel="entlife">
-    <title lang="es">El hombre más buscado</title>
-    <desc lang="es">A Chechen Muslim illegally immigrates to Hamburg, where he gets caught in the international war on terror.</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/284ba6c12104fc6133bb5f6a2a32eb88?w=400" />
-  </programme>
-  <programme start="20261227065648 +0000" stop="20261227085947 +0000" channel="entlife">
-    <title lang="es">Culpable en la mafia</title>
-    <desc lang="es">Tras años de investigación, el proceso criminal más largo de la historia de Estados Unidos sentó en el banquillo a veinte miembros de la familia Lucchese, conocida por sus conexiones con la mafia; se les acusaba de 76 delitos. El Gobierno de Estados Unidos se había propuesto a...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2adeb461a743d103108713c473cb7eaa?w=400" />
-  </programme>
-  <programme start="20261227085947 +0000" stop="20261227104718 +0000" channel="entlife">
-    <title lang="es">El Sexto Sentido</title>
-    <desc lang="es">El doctor Malcom Crowe es un conocido psicólogo infantil de Philadelphia que vive obsesionado por el doloroso recuerdo de un joven paciente desequilibrado al que fue incapaz de ayudar. Cuando conoce a Cole Sear, un aterrorizado y confuso niño de ocho años que necesita tratamie...</desc>
-    <category lang="es">Misterio</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fc4d4c68a15cd70374b791e9bee3054a?w=400" />
-  </programme>
-  <programme start="20261227104718 +0000" stop="20261227130116 +0000" channel="entlife">
-    <title lang="es">Golpes del Destino</title>
-    <desc lang="es">Después de haber entrenado y representado a los mejores púgiles, Frankie Dunn regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que es además su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención qu...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/747cd068dd298b0efcea80202d2983ed?w=400" />
-  </programme>
-  <programme start="20261227130116 +0000" stop="20261227134537 +0000" channel="entlife">
-    <title lang="es">Dr. House</title>
-    <sub-title lang="es">No debes saberlo</sub-title>
-    <desc lang="es">Un mago intenta hacer un truco de magia parecido al de Houdini al sumergirse en un tanque lleno de agua y tratar de escapar de él. Sin embargo su corazón se para. Mientras tanto House tiene que despedir a uno de sus médicos, pero los reta a conseguir unas bragas de la Dra. Cud...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6b87fa5ec5f3f688131d8ec3231bcb63?w=400" />
-  </programme>
-  <programme start="20261227134537 +0000" stop="20261227143000 +0000" channel="entlife">
-    <title lang="es">Anatomía según Grey</title>
-    <sub-title lang="es">Invasión</sub-title>
-    <desc lang="es">Los residentes de Seattle Grace y Mercy West compiten por cirugías y sus carreras al comenzar el primer día de la fusión de los hospitales.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/002a633747179ae32983844beb447a83?w=400" />
-  </programme>
-  <programme start="20261227143000 +0000" stop="20261227145840 +0000" channel="entlife">
-    <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 3</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/76b061b9c29ccbd81d8dd58c531e6a66?w=400" />
-  </programme>
   <programme start="20261227145840 +0000" stop="20261227165433 +0000" channel="entlife">
     <title lang="es">Luna de miel en familia</title>
     <desc lang="es">Un hombre y una mujer va un resort con sus respectivas familias y no pueden ocultar su sorpresa al verse el uno al otro. Ya se conocían, había tenido una cita a ciegas hace algún tiempo, una cita cuyo resultado no había sido para nada satisfactorio. No obstante, contra todo pr...</desc>
@@ -5086,30 +4827,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0554c437a7894ca4c3f39d84746e660a?w=400" />
   </programme>
-  <programme start="20261227060915 +0000" stop="20261227085939 +0000" channel="entextreme">
-    <title lang="es">El Plan Perfecto:  El Más Buscado</title>
-    <desc lang="es">Un negociador de rehenes de la policía de Nueva York se asocia con un agente federal para rescatar a docenas de turistas retenidos como rehenes durante un asedio de 10 horas en la Reserva Federal de los Estados Unidos. Secuela de la película de 2006 Inside Man.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7bd0119b04c8a851b9a723ce37aedfce?w=400" />
-  </programme>
-  <programme start="20261227085939 +0000" stop="20261227111745 +0000" channel="entextreme">
-    <title lang="es">Star Wars: El ascenso de Skywalker</title>
-    <desc lang="es">Un año después de los eventos de "Los últimos Jedi", los restos de la Resistencia se enfrentarán una vez más a la Primera Orden, involucrando conflictos del pasado y del presente. Mientras tanto, el antiguo conflicto entre los Jedi y los Sith llegará a su clímax, lo que llevar...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/62c6324836ac579078902a760957feb2?w=400" />
-  </programme>
-  <programme start="20261227111745 +0000" stop="20261227130748 +0000" channel="entextreme">
-    <title lang="es">X-Men: Dark Phoenix</title>
-    <desc lang="es">Jean Grey comienza a desarrollar increíbles poderes que la corrompen y la convierten en un Fénix Oscuro, haciendo que los X-Men decidan si su vida vale más que toda la humanidad.</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/61c4fec3ab8e6a24d1db861c6905cddf?w=400" />
-  </programme>
-  <programme start="20261227130748 +0000" stop="20261227151714 +0000" channel="entextreme">
-    <title lang="es">X-Men: Primera generación</title>
-    <desc lang="es">En la década de 1960, los humanos con superpoderes Charles Xavier y Erik Lensherr trabajan juntos para encontrar otros como ellos, pero la búsqueda vengativa de Erik de un ambicioso mutante que arruinó su vida provoca un cisma que los divide.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9f10e830191eb51394d9366f7253e7dd?w=400" />
-  </programme>
   <programme start="20261227151714 +0000" stop="20261227170015 +0000" channel="entextreme">
     <title lang="es">S.O.S. Vecinos al ataque</title>
     <desc lang="es">Cuando nuevos vecinos secretos se mudan a la casa de al lado, el suburbano Ray Peterson y sus amigos dejan que su paranoia se apodere de ellos cuando comienzan a sospechar de las malas acciones de los recién llegados y comienzan una investigación. Pero no es así como Ray, que...</desc>
@@ -5541,65 +5258,6 @@
     <desc lang="es">El geólogo Adrian Helmsley, descubre de que el núcleo de la Tierra se está calentando. Teme que la corteza se vuelva inestable, coincidiendo con las predicciones mayas del fin del mundo. Entre tanto, los líderes del mundo "venden" plazas para escapar del cataclismo. El escrito...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2108e9fca04c4f779afc25a22a0e33ac?w=400" />
-  </programme>
-  <programme start="20261227044214 +0000" stop="20261227063507 +0000" channel="entcomedy">
-    <title lang="es">Los espíritus de la isla</title>
-    <desc lang="es">Ambientada en una isla remota frente a la costa oeste de Irlanda, ‘Almas en pena de Inisherin’ cuenta la historia de dos amigos de toda la vida, Pádraic y Colm, quienes se encuentran en un callejón sin salida cuando Colm pone fin a su amistad de un modo abrupto. Un Pádraic ató...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d4ddb531bd417c11e25761d434628ee?w=400" />
-  </programme>
-  <programme start="20261227063507 +0000" stop="20261227085904 +0000" channel="entcomedy">
-    <title lang="es">El ladrón de orquídeas</title>
-    <desc lang="es">El confundido guionista de Los Ángeles, Charlie Kaufman, está abrumado por sentimientos de insuficiencia, frustración sexual, autodesprecio y por las ambiciones de guionista de su hermano gemelo Donald. Mientras se esfuerza por adaptar "El ladrón de orquídeas", de Susan Orlean...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e109d6358fe9b3d1a4d07f7ad40e225c?w=400" />
-  </programme>
-  <programme start="20261227085904 +0000" stop="20261227120046 +0000" channel="entcomedy">
-    <title lang="es">Loco y estúpido amor</title>
-    <desc lang="es">La situación del cuarentón y puritano Cal Weaver es perfecta: tiene un buen trabajo, una bonita casa y unos hijos estupendos y está casado con el amor de su adolescencia. Sin embargo, cuando Cal se entera de que su esposa, Emily, le ha engañado y quiere divorciarse, su vida ‘p...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd94e0980d0c3aa397e5853daa4f35e1?w=400" />
-  </programme>
-  <programme start="20261227120046 +0000" stop="20261227123004 +0000" channel="entcomedy">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">El Niño Dorado</sub-title>
-    <desc lang="es">Un enorme nivel de azúcar hace que Baby rebote en las paredes, y así es como consigue un misterioso golpe que se transforma en un majestuoso cuerno dorado. Resulta que el cuerno es el signo del líder profetizado de los dinosaurios, por lo que Baby se convierte en el rey... lo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ec43e46f653c642a3c4653424520086a?w=400" />
-  </programme>
-  <programme start="20261227123004 +0000" stop="20261227130102 +0000" channel="entcomedy">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">Primos cariñosos</sub-title>
-    <desc lang="es">Fran conoce al hombre de sus sueños, pero terminan estando emparentados. Fran queda tan deprimida que Maxwell la envía a terapia psicológica.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5fe15d35edbbbdbb5bb853357d117667?w=400" />
-  </programme>
-  <programme start="20261227130102 +0000" stop="20261227133149 +0000" channel="entcomedy">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Vagos paralizados, Chantaje, Agua helada</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7e03cb369b965b05f136cb167845afdc?w=400" />
-  </programme>
-  <programme start="20261227133149 +0000" stop="20261227140135 +0000" channel="entcomedy">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Mirando a través de la ventana</sub-title>
-    <desc lang="es">During a power outage, ALF believes that Raquel was murdered by Trevor when he watches them have arguments through their windows.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/369770c69d2d34b546c7ec3a90b3cd29?w=400" />
-  </programme>
-  <programme start="20261227140135 +0000" stop="20261227143010 +0000" channel="entcomedy">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">Mis pobres angelitos</sub-title>
-    <desc lang="es">Francis está de nuevo en casa! Debe cuidar a sus hermanos mientras Hal y Lois van a una boda de la familia; al parecer todo es normal pero hay un truco... El regreso de Francis a casa y abandonar la academia militarizada Marlin, dependerá de su comportamiento en esta ausencia...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/942398dc535db7874fad0b6f711d4129?w=400" />
-  </programme>
-  <programme start="20261227143010 +0000" stop="20261227150155 +0000" channel="entcomedy">
-    <title lang="es">Friends</title>
-    <sub-title lang="es">Navidad en Tulsa</sub-title>
-    <desc lang="es">Por el trabajo, Chandler debe pasar la Navidad en Oklahoma sin sus amigos.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e877d4911fba2e1c6a37a34edb0c3e05?w=400" />
   </programme>
   <programme start="20261227150155 +0000" stop="20261227153135 +0000" channel="entcomedy">
     <title lang="es">El Chavo</title>
@@ -6414,51 +6072,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b1bdd53c8d822cd70a43c8be0db2c36d?w=400" />
   </programme>
-  <programme start="20261227122301 +0000" stop="20261227123909 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227123909 +0000" stop="20261227134230 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
-    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227134230 +0000" stop="20261227144340 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227144340 +0000" stop="20261227154538 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
-    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227154538 +0000" stop="20261227165025 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227165025 +0000" stop="20261227175159 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
-    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227175159 +0000" stop="20261227191501 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227191501 +0000" stop="20261227202543 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
-    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
-  <programme start="20261227202543 +0000" stop="20261227213813 +0000" channel="TYC-SPORTS-FAN">
-    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
-    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
-    <category lang="es">Deportes</category>
-  </programme>
   <programme start="20261227213813 +0000" stop="20261227233851 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
@@ -6509,7 +6122,57 @@
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
   </programme>
-  <programme start="20261228094323 +0000" stop="20261228114341 +0000" channel="TYC-SPORTS-FAN">
+  <programme start="20261228094323 +0000" stop="20261228114401 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228114401 +0000" stop="20261228124929 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228124929 +0000" stop="20261228135250 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Instituto vs. River Plate 2026 Liga Profesional 2</title>
+    <desc lang="es">River mostró jerarquía en Alta Córdoba, venció 0-1 a Instituto y sacó boleto a las semifinales del Torneo Clausura.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228135250 +0000" stop="20261228145400 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es"> Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228145400 +0000" stop="20261228155558 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Velez vs. Independiente 2026 Liga Profesional 2</title>
+    <desc lang="es">Independiente dio el golpe en Liniers, superó 3-1 por penales a Vélez tras igualar 1-1 y se metió en semifinales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228155558 +0000" stop="20261228170045 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es">Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228170045 +0000" stop="20261228180219 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Rosario Central vs. Gimnasia de Mendoza 2026 Liga Profesional 2</title>
+    <desc lang="es"> Contundencia canalla en Arroyito: Rosario Central derrotó 3-1 a Gimnasia de Mendoza y avanzó sin sobresaltos a cuartos.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228180219 +0000" stop="20261228192521 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228192521 +0000" stop="20261228203603 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">2 Boca Juniors vs. Banfield 2026 Copa Argentina</title>
+    <desc lang="es">Boca Juniors y Banfield se miden en un cruce decisivo por la Copa Argentina 2026.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228203603 +0000" stop="20261228214833 +0000" channel="TYC-SPORTS-FAN">
+    <title lang="es">1 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
+    <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261228214833 +0000" stop="20261228234851 +0000" channel="TYC-SPORTS-FAN">
     <title lang="es">2 Boca Juniors vs. Defensa y Justicia 2026 Liga Profesional 2</title>
     <desc lang="es">¡Boca campeón! Le ganó 1-0 a Defensa y se coronó en lo más alto; ambos clasificaron a octavos de final.</desc>
     <category lang="es">Deportes</category>
